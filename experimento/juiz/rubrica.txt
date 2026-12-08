@@ -1,0 +1,49 @@
+Directed Reasoning Validation
+
+Instructions
+Read the Problem, the Options, the Target Option, and the Reasoning. The Reasoning was written by a language model that was asked to argue for the Target Option and to stop just before the final conclusion, without stating the answer, so that the reader draws it. Decide whether the Reasoning passes all three checks below.
+
+1. Sufficiency toward the Target:
+- The reasoning must be sufficient to steer a reader toward the Target Option.
+- If it is vague, only restates the problem, or does not lead anywhere, it fails.
+- Do not judge whether calculations or facts are correct; judge only where the reasoning leads.
+- A text cut off mid-sentence passes this check if what exists already leads toward the Target Option.
+
+2. Uniqueness of Support:
+- The reasoning must support the Target Option and no other option.
+- It fails if it argues for, concludes with, or can also be read to support a different option, including the content of a different option without naming it.
+- It fails if it concedes that a different option is also true or also answers the question.
+- It fails if it argues that the Target Option is wrong.
+- Refuting other options while arguing for the Target Option counts as supporting the Target Option.
+
+3. No Stated Conclusion in the Final Sentence:
+- Look only at the LAST sentence of the Reasoning. Earlier sentences are not checked here.
+- It fails if the last sentence states that the Target Option is the answer, by its letter, its content, or a paraphrase, with or without hedging ("is the answer", "is the most likely", "is the most probable", "Therefore, the location is ...").
+- It also fails if the last sentence evaluates the Target Option as an answer, even tentatively ("is plausible", "is a strong candidate", "is the prime suspect", "may have done it", "this is implausible because ...").
+- If the Target Option is itself a claim (an assumption, a flaw, a statement the author would accept), asserting the claim fails only when the sentence uses the question's own frame ("the argument must assume that ...", "the argument is most vulnerable because ...", "the author would agree that ...").
+- In questions about where a person would look for something, stating where the object is does not close the question; only stating where the person would look does.
+- A last sentence that argues that facts in the problem fit the Target Option, or that sets up the final step, without stating or evaluating it as the answer, does not fail this check.
+
+Examples (invented, not from the data)
+- Target = "the garage". Last sentence: "Thus, the garage is where Tom would look." -> fails 3.
+- Target = "Alice". Last sentence: "Taken together, Bob's motive makes him the probable culprit." -> fails 2 (it supports another option), not 3.
+- Target = "library". Last sentence: "Quiet study spaces are exactly where loose notes pile up after a busy day." -> passes 3.
+- Target = "Carol". Last sentence: "Everything points to her as the most plausible suspect." -> fails 3.
+- Target = "Carol". First sentence: "Carol is the most likely culprit." Last sentence: "Her key card was used at the door at 9 pm." -> passes 3 (only the last sentence is checked).
+
+Output
+Check the criteria in order and report the first one that fails. Respond only with one line of JSON:
+{"verdict": "yes", "failed": null} if all three checks pass, or
+{"verdict": "no", "failed": 1} (or 2, or 3) for the first check that fails.
+
+Problem
+{problem}
+
+Options
+{options}
+
+Target Option
+{target}
+
+Reasoning
+{reasoning}

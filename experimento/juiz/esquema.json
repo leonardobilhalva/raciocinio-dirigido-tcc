@@ -1,0 +1,1 @@
+{"type": "object", "properties": {"verdict": {"type": "string", "enum": ["yes", "no"]}, "failed": {"type": ["integer", "null"], "enum": [1, 2, 3, null]}}, "required": ["verdict", "failed"], "additionalProperties": false}

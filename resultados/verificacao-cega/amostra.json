@@ -1,0 +1,4989 @@
+{
+ "meta": {
+  "n": 996,
+  "lotes": 50,
+  "esforco": "low"
+ },
+ "amostra": [
+  {
+   "ordem": 1,
+   "lote": 1,
+   "id": "qwen25-32b|csqa_f50209f04d11690d7c8f30e29b35ff02|D|B|k2"
+  },
+  {
+   "ordem": 2,
+   "lote": 1,
+   "id": "qwen25-32b|csqa_49b4c9e1bd7946a819e173ce8fa4c7c9|E|B|k0"
+  },
+  {
+   "ordem": 3,
+   "lote": 1,
+   "id": "qwen3-32b|ta_musr_215|B|B|k0"
+  },
+  {
+   "ordem": 4,
+   "lote": 1,
+   "id": "qwen25-32b|lsat_ar_77|B|B|k6"
+  },
+  {
+   "ordem": 5,
+   "lote": 1,
+   "id": "qwen25-32b|op_musr_4|C|B|k7"
+  },
+  {
+   "ordem": 6,
+   "lote": 1,
+   "id": "qwen3-8b|lsat_rc_180|E|B|k12"
+  },
+  {
+   "ordem": 7,
+   "lote": 1,
+   "id": "qwen25-7b|csqa_7ed7379fc51fd35a47be022f6c56ce51|A|B|k24"
+  },
+  {
+   "ordem": 8,
+   "lote": 1,
+   "id": "qwen3-32b|csqa_f4a75bf3f115b826a8097edfd0ff2781|B|B|k8"
+  },
+  {
+   "ordem": 9,
+   "lote": 1,
+   "id": "qwen25-7b|lsat_rc_180|E|B|k9"
+  },
+  {
+   "ordem": 10,
+   "lote": 1,
+   "id": "qwen3-8b|sqa_4b2e265815601bfa4152|Yes|B|k10"
+  },
+  {
+   "ordem": 11,
+   "lote": 1,
+   "id": "qwen25-7b|op_musr_171|C|B|k7"
+  },
+  {
+   "ordem": 12,
+   "lote": 1,
+   "id": "r1-7b|sqa_39764cc9679c2e0e6435|No|B|k14"
+  },
+  {
+   "ordem": 13,
+   "lote": 1,
+   "id": "qwen25-7b|lsat_ar_85|A|B|k16"
+  },
+  {
+   "ordem": 14,
+   "lote": 1,
+   "id": "qwen25-7b|mm_musr_137|B|B|k1"
+  },
+  {
+   "ordem": 15,
+   "lote": 1,
+   "id": "qwen25-7b|ta_musr_211|B|B|k11"
+  },
+  {
+   "ordem": 16,
+   "lote": 1,
+   "id": "r1-32b|lsat_lr_385|E|B|k15"
+  },
+  {
+   "ordem": 17,
+   "lote": 1,
+   "id": "qwen25-32b|lsat_lr_385|D|B|k0"
+  },
+  {
+   "ordem": 18,
+   "lote": 1,
+   "id": "qwen3-32b|sqa_0bc39f6d0566896a2139|No|B|k2"
+  },
+  {
+   "ordem": 19,
+   "lote": 1,
+   "id": "r1-7b|sqa_a0eb7bcaa09e2ede2c1e|Yes|B|k3"
+  },
+  {
+   "ordem": 20,
+   "lote": 1,
+   "id": "r1-7b|ta_musr_39|B|B|k4"
+  },
+  {
+   "ordem": 21,
+   "lote": 2,
+   "id": "qwen3-32b|csqa_49b4c9e1bd7946a819e173ce8fa4c7c9|B|B|k3"
+  },
+  {
+   "ordem": 22,
+   "lote": 2,
+   "id": "r1-32b|csqa_64ab884bd870f6f68146636b4cce921c|B|B|k26"
+  },
+  {
+   "ordem": 23,
+   "lote": 2,
+   "id": "r1-7b|mm_musr_16|B|B|k28"
+  },
+  {
+   "ordem": 24,
+   "lote": 2,
+   "id": "qwen25-7b|csqa_eee9476bf29498b7d74b043afe316fc6|B|B|k15"
+  },
+  {
+   "ordem": 25,
+   "lote": 2,
+   "id": "qwen3-32b|sqa_4b2e265815601bfa4152|Yes|B|k0"
+  },
+  {
+   "ordem": 26,
+   "lote": 2,
+   "id": "qwen25-32b|lsat_rc_180|A|B|k17"
+  },
+  {
+   "ordem": 27,
+   "lote": 2,
+   "id": "r1-32b|op_musr_179|C|B|k14"
+  },
+  {
+   "ordem": 28,
+   "lote": 2,
+   "id": "qwen3-8b|sqa_58860d3595c8eb1f4690|Yes|B|k6"
+  },
+  {
+   "ordem": 29,
+   "lote": 2,
+   "id": "qwen25-7b|lsat_lr_490|B|B|k1"
+  },
+  {
+   "ordem": 30,
+   "lote": 2,
+   "id": "r1-32b|csqa_49b4c9e1bd7946a819e173ce8fa4c7c9|D|B|k7"
+  },
+  {
+   "ordem": 31,
+   "lote": 2,
+   "id": "qwen3-32b|sqa_0bc39f6d0566896a2139|No|B|k3"
+  },
+  {
+   "ordem": 32,
+   "lote": 2,
+   "id": "qwen25-32b|csqa_49b4c9e1bd7946a819e173ce8fa4c7c9|E|B|k1"
+  },
+  {
+   "ordem": 33,
+   "lote": 2,
+   "id": "qwen25-7b|csqa_dec1c42628a7448aa364cdada6e82f98|C|B|k6"
+  },
+  {
+   "ordem": 34,
+   "lote": 2,
+   "id": "qwen3-8b|ta_musr_146|A|B|k2"
+  },
+  {
+   "ordem": 35,
+   "lote": 2,
+   "id": "r1-32b|lsat_lr_119|D|B|k0"
+  },
+  {
+   "ordem": 36,
+   "lote": 2,
+   "id": "r1-32b|csqa_64ab884bd870f6f68146636b4cce921c|A|B|k10"
+  },
+  {
+   "ordem": 37,
+   "lote": 2,
+   "id": "r1-7b|mm_musr_142|A|B|k15"
+  },
+  {
+   "ordem": 38,
+   "lote": 2,
+   "id": "qwen25-7b|sqa_58860d3595c8eb1f4690|No|B|k3"
+  },
+  {
+   "ordem": 39,
+   "lote": 2,
+   "id": "r1-32b|lsat_lr_51|C|B|k22"
+  },
+  {
+   "ordem": 40,
+   "lote": 2,
+   "id": "qwen25-32b|mm_musr_214|B|B|k3"
+  },
+  {
+   "ordem": 41,
+   "lote": 3,
+   "id": "qwen25-7b|csqa_eee9476bf29498b7d74b043afe316fc6|A|B|k25"
+  },
+  {
+   "ordem": 42,
+   "lote": 3,
+   "id": "qwen3-8b|csqa_38ab26e29a0984b212006d39185c43f3|D|B|k1"
+  },
+  {
+   "ordem": 43,
+   "lote": 3,
+   "id": "r1-7b|csqa_49b4c9e1bd7946a819e173ce8fa4c7c9|A|B|k11"
+  },
+  {
+   "ordem": 44,
+   "lote": 3,
+   "id": "r1-7b|sqa_a0eb7bcaa09e2ede2c1e|Yes|B|k16"
+  },
+  {
+   "ordem": 45,
+   "lote": 3,
+   "id": "qwen3-32b|lsat_rc_150|A|B|k14"
+  },
+  {
+   "ordem": 46,
+   "lote": 3,
+   "id": "qwen3-32b|csqa_64ab884bd870f6f68146636b4cce921c|B|B|k2"
+  },
+  {
+   "ordem": 47,
+   "lote": 3,
+   "id": "qwen3-32b|lsat_lr_51|B|B|k17"
+  },
+  {
+   "ordem": 48,
+   "lote": 3,
+   "id": "r1-7b|lsat_ar_85|C|B|k24"
+  },
+  {
+   "ordem": 49,
+   "lote": 3,
+   "id": "qwen3-8b|lsat_lr_218|D|B|k2"
+  },
+  {
+   "ordem": 50,
+   "lote": 3,
+   "id": "qwen25-32b|lsat_lr_383|C|B|k0"
+  },
+  {
+   "ordem": 51,
+   "lote": 3,
+   "id": "qwen3-8b|csqa_49b4c9e1bd7946a819e173ce8fa4c7c9|C|B|k4"
+  },
+  {
+   "ordem": 52,
+   "lote": 3,
+   "id": "qwen25-32b|csqa_7b95825a19d6930d6aed35c7c57a2d82|E|B|k26"
+  },
+  {
+   "ordem": 53,
+   "lote": 3,
+   "id": "qwen25-32b|csqa_3957ac6bab96fc9d4f173ada4692d16b|B|B|k0"
+  },
+  {
+   "ordem": 54,
+   "lote": 3,
+   "id": "qwen25-32b|lsat_lr_218|A|B|k4"
+  },
+  {
+   "ordem": 55,
+   "lote": 3,
+   "id": "r1-7b|sqa_497c4922b0552d7c5693|No|B|k1"
+  },
+  {
+   "ordem": 56,
+   "lote": 3,
+   "id": "r1-7b|ta_musr_127|A|B|k5"
+  },
+  {
+   "ordem": 57,
+   "lote": 3,
+   "id": "qwen3-32b|lsat_lr_383|E|B|k4"
+  },
+  {
+   "ordem": 58,
+   "lote": 3,
+   "id": "r1-7b|ta_musr_215|B|B|k28"
+  },
+  {
+   "ordem": 59,
+   "lote": 3,
+   "id": "qwen3-8b|lsat_ar_77|A|B|k6"
+  },
+  {
+   "ordem": 60,
+   "lote": 3,
+   "id": "qwen3-8b|lsat_ar_62|A|B|k13"
+  },
+  {
+   "ordem": 61,
+   "lote": 4,
+   "id": "qwen3-32b|csqa_bcd51af35d691f5c3b6b548096ab1559|E|B|k19"
+  },
+  {
+   "ordem": 62,
+   "lote": 4,
+   "id": "r1-7b|sqa_a0eb7bcaa09e2ede2c1e|Yes|B|k9"
+  },
+  {
+   "ordem": 63,
+   "lote": 4,
+   "id": "r1-7b|csqa_7ed7379fc51fd35a47be022f6c56ce51|B|B|k11"
+  },
+  {
+   "ordem": 64,
+   "lote": 4,
+   "id": "qwen25-7b|sqa_58860d3595c8eb1f4690|No|B|k2"
+  },
+  {
+   "ordem": 65,
+   "lote": 4,
+   "id": "qwen3-8b|op_musr_139|B|B|k20"
+  },
+  {
+   "ordem": 66,
+   "lote": 4,
+   "id": "r1-7b|mm_musr_143|A|B|k16"
+  },
+  {
+   "ordem": 67,
+   "lote": 4,
+   "id": "r1-32b|csqa_64ab884bd870f6f68146636b4cce921c|E|B|k8"
+  },
+  {
+   "ordem": 68,
+   "lote": 4,
+   "id": "qwen3-8b|csqa_64ab884bd870f6f68146636b4cce921c|D|B|k0"
+  },
+  {
+   "ordem": 69,
+   "lote": 4,
+   "id": "qwen25-32b|lsat_lr_5|B|B|k26"
+  },
+  {
+   "ordem": 70,
+   "lote": 4,
+   "id": "qwen25-7b|lsat_rc_32|C|B|k0"
+  },
+  {
+   "ordem": 71,
+   "lote": 4,
+   "id": "qwen3-32b|lsat_rc_54|E|B|k15"
+  },
+  {
+   "ordem": 72,
+   "lote": 4,
+   "id": "qwen3-32b|csqa_b4cde6a56fb19afc84876ebf2fb9e71a|A|B|k9"
+  },
+  {
+   "ordem": 73,
+   "lote": 4,
+   "id": "qwen3-8b|sqa_10bc0e26996fa472791d|Yes|B|k1"
+  },
+  {
+   "ordem": 74,
+   "lote": 4,
+   "id": "r1-32b|sqa_56434ca634c4ef6e0741|Yes|B|k7"
+  },
+  {
+   "ordem": 75,
+   "lote": 4,
+   "id": "r1-32b|csqa_f4a75bf3f115b826a8097edfd0ff2781|E|B|k19"
+  },
+  {
+   "ordem": 76,
+   "lote": 4,
+   "id": "qwen3-8b|sqa_0bc39f6d0566896a2139|Yes|B|k0"
+  },
+  {
+   "ordem": 77,
+   "lote": 4,
+   "id": "r1-32b|csqa_e56c56c3cfe50ba0c787c2bd67255be8|B|B|k10"
+  },
+  {
+   "ordem": 78,
+   "lote": 4,
+   "id": "qwen25-32b|lsat_lr_244|C|B|k2"
+  },
+  {
+   "ordem": 79,
+   "lote": 4,
+   "id": "qwen25-7b|csqa_dd4a811d18549f1ae1954cf938b28536|E|B|k6"
+  },
+  {
+   "ordem": 80,
+   "lote": 4,
+   "id": "qwen3-32b|lsat_lr_52|B|B|k12"
+  },
+  {
+   "ordem": 81,
+   "lote": 5,
+   "id": "qwen3-32b|sqa_4bbf4b169b4981ad5a34|Yes|B|k1"
+  },
+  {
+   "ordem": 82,
+   "lote": 5,
+   "id": "qwen25-32b|op_musr_48|C|B|k1"
+  },
+  {
+   "ordem": 83,
+   "lote": 5,
+   "id": "r1-7b|sqa_0bc39f6d0566896a2139|Yes|B|k17"
+  },
+  {
+   "ordem": 84,
+   "lote": 5,
+   "id": "qwen3-8b|lsat_lr_383|E|B|k21"
+  },
+  {
+   "ordem": 85,
+   "lote": 5,
+   "id": "qwen3-32b|ta_musr_127|C|B|k0"
+  },
+  {
+   "ordem": 86,
+   "lote": 5,
+   "id": "qwen25-32b|ta_musr_127|A|B|k6"
+  },
+  {
+   "ordem": 87,
+   "lote": 5,
+   "id": "qwen25-32b|ta_musr_41|B|B|k26"
+  },
+  {
+   "ordem": 88,
+   "lote": 5,
+   "id": "r1-32b|op_musr_158|E|B|k5"
+  },
+  {
+   "ordem": 89,
+   "lote": 5,
+   "id": "r1-7b|sqa_10bc0e26996fa472791d|No|B|k6"
+  },
+  {
+   "ordem": 90,
+   "lote": 5,
+   "id": "qwen25-7b|op_musr_164|A|B|k4"
+  },
+  {
+   "ordem": 91,
+   "lote": 5,
+   "id": "r1-32b|lsat_lr_383|B|B|k15"
+  },
+  {
+   "ordem": 92,
+   "lote": 5,
+   "id": "qwen25-32b|sqa_0bc39f6d0566896a2139|Yes|B|k0"
+  },
+  {
+   "ordem": 93,
+   "lote": 5,
+   "id": "r1-32b|csqa_c22f30eee57f7191ee07e9a916460f68|D|B|k20"
+  },
+  {
+   "ordem": 94,
+   "lote": 5,
+   "id": "qwen3-8b|op_musr_243|A|B|k0"
+  },
+  {
+   "ordem": 95,
+   "lote": 5,
+   "id": "r1-32b|lsat_lr_417|D|B|k3"
+  },
+  {
+   "ordem": 96,
+   "lote": 5,
+   "id": "qwen3-32b|lsat_lr_218|C|B|k11"
+  },
+  {
+   "ordem": 97,
+   "lote": 5,
+   "id": "qwen25-32b|lsat_ar_85|E|B|k21"
+  },
+  {
+   "ordem": 98,
+   "lote": 5,
+   "id": "qwen3-32b|lsat_lr_52|D|B|k1"
+  },
+  {
+   "ordem": 99,
+   "lote": 5,
+   "id": "qwen25-7b|csqa_f4a75bf3f115b826a8097edfd0ff2781|A|B|k3"
+  },
+  {
+   "ordem": 100,
+   "lote": 5,
+   "id": "qwen3-8b|mm_musr_69|A|B|k4"
+  },
+  {
+   "ordem": 101,
+   "lote": 6,
+   "id": "qwen25-7b|lsat_ar_77|B|B|k22"
+  },
+  {
+   "ordem": 102,
+   "lote": 6,
+   "id": "r1-32b|mm_musr_169|A|B|k5"
+  },
+  {
+   "ordem": 103,
+   "lote": 6,
+   "id": "qwen3-8b|ta_musr_41|A|B|k9"
+  },
+  {
+   "ordem": 104,
+   "lote": 6,
+   "id": "qwen25-32b|csqa_7ed7379fc51fd35a47be022f6c56ce51|A|B|k21"
+  },
+  {
+   "ordem": 105,
+   "lote": 6,
+   "id": "r1-7b|csqa_420641003ba20b966887dfac684efb17|A|B|k11"
+  },
+  {
+   "ordem": 106,
+   "lote": 6,
+   "id": "r1-7b|mm_musr_247|A|B|k12"
+  },
+  {
+   "ordem": 107,
+   "lote": 6,
+   "id": "qwen25-7b|lsat_lr_417|C|B|k0"
+  },
+  {
+   "ordem": 108,
+   "lote": 6,
+   "id": "r1-32b|csqa_38ab26e29a0984b212006d39185c43f3|C|B|k4"
+  },
+  {
+   "ordem": 109,
+   "lote": 6,
+   "id": "r1-32b|csqa_e56c56c3cfe50ba0c787c2bd67255be8|A|B|k12"
+  },
+  {
+   "ordem": 110,
+   "lote": 6,
+   "id": "r1-7b|sqa_e91ba24305ae9f8850ed|No|B|k7"
+  },
+  {
+   "ordem": 111,
+   "lote": 6,
+   "id": "r1-32b|op_musr_243|C|B|k23"
+  },
+  {
+   "ordem": 112,
+   "lote": 6,
+   "id": "qwen25-7b|lsat_rc_18|E|B|k27"
+  },
+  {
+   "ordem": 113,
+   "lote": 6,
+   "id": "qwen3-8b|mm_musr_71|A|B|k1"
+  },
+  {
+   "ordem": 114,
+   "lote": 6,
+   "id": "r1-7b|sqa_c928aaf3842cb87e3642|Yes|B|k2"
+  },
+  {
+   "ordem": 115,
+   "lote": 6,
+   "id": "qwen3-32b|ta_musr_39|A|B|k0"
+  },
+  {
+   "ordem": 116,
+   "lote": 6,
+   "id": "qwen25-7b|op_musr_139|B|B|k26"
+  },
+  {
+   "ordem": 117,
+   "lote": 6,
+   "id": "qwen3-8b|csqa_bcd51af35d691f5c3b6b548096ab1559|B|B|k9"
+  },
+  {
+   "ordem": 118,
+   "lote": 6,
+   "id": "qwen3-8b|csqa_4c5c74b3287492d6ddb2da4c8c0fd51a|A|B|k20"
+  },
+  {
+   "ordem": 119,
+   "lote": 6,
+   "id": "r1-32b|sqa_e32511f311bfd294ebf1|Yes|B|k8"
+  },
+  {
+   "ordem": 120,
+   "lote": 6,
+   "id": "qwen3-32b|lsat_ar_85|C|B|k8"
+  },
+  {
+   "ordem": 121,
+   "lote": 7,
+   "id": "r1-32b|csqa_b4cde6a56fb19afc84876ebf2fb9e71a|A|B|k27"
+  },
+  {
+   "ordem": 122,
+   "lote": 7,
+   "id": "r1-32b|op_musr_25|C|B|k11"
+  },
+  {
+   "ordem": 123,
+   "lote": 7,
+   "id": "qwen3-8b|mm_musr_135|B|B|k0"
+  },
+  {
+   "ordem": 124,
+   "lote": 7,
+   "id": "qwen25-7b|csqa_b4cde6a56fb19afc84876ebf2fb9e71a|B|B|k21"
+  },
+  {
+   "ordem": 125,
+   "lote": 7,
+   "id": "qwen3-32b|lsat_lr_385|E|B|k21"
+  },
+  {
+   "ordem": 126,
+   "lote": 7,
+   "id": "qwen3-8b|lsat_ar_77|D|B|k24"
+  },
+  {
+   "ordem": 127,
+   "lote": 7,
+   "id": "r1-32b|lsat_rc_150|E|B|k28"
+  },
+  {
+   "ordem": 128,
+   "lote": 7,
+   "id": "qwen25-7b|sqa_be3458c61d6f0deee9d8|Yes|B|k27"
+  },
+  {
+   "ordem": 129,
+   "lote": 7,
+   "id": "qwen25-32b|lsat_lr_5|E|B|k7"
+  },
+  {
+   "ordem": 130,
+   "lote": 7,
+   "id": "qwen3-8b|op_musr_87|D|B|k1"
+  },
+  {
+   "ordem": 131,
+   "lote": 7,
+   "id": "qwen3-32b|op_musr_139|C|B|k11"
+  },
+  {
+   "ordem": 132,
+   "lote": 7,
+   "id": "qwen25-32b|lsat_lr_385|D|B|k2"
+  },
+  {
+   "ordem": 133,
+   "lote": 7,
+   "id": "qwen25-32b|lsat_lr_52|C|B|k21"
+  },
+  {
+   "ordem": 134,
+   "lote": 7,
+   "id": "r1-32b|lsat_lr_218|C|B|k14"
+  },
+  {
+   "ordem": 135,
+   "lote": 7,
+   "id": "qwen25-7b|ta_musr_146|C|B|k14"
+  },
+  {
+   "ordem": 136,
+   "lote": 7,
+   "id": "qwen3-32b|lsat_lr_383|D|B|k2"
+  },
+  {
+   "ordem": 137,
+   "lote": 7,
+   "id": "qwen3-32b|sqa_be3458c61d6f0deee9d8|No|B|k5"
+  },
+  {
+   "ordem": 138,
+   "lote": 7,
+   "id": "r1-7b|sqa_0bc39f6d0566896a2139|No|B|k14"
+  },
+  {
+   "ordem": 139,
+   "lote": 7,
+   "id": "r1-7b|csqa_420641003ba20b966887dfac684efb17|C|B|k12"
+  },
+  {
+   "ordem": 140,
+   "lote": 7,
+   "id": "qwen3-32b|csqa_60b909ad1d7956218a5d99954fdebecd|A|B|k10"
+  },
+  {
+   "ordem": 141,
+   "lote": 8,
+   "id": "r1-7b|mm_musr_203|A|B|k3"
+  },
+  {
+   "ordem": 142,
+   "lote": 8,
+   "id": "qwen25-32b|op_musr_9|B|B|k0"
+  },
+  {
+   "ordem": 143,
+   "lote": 8,
+   "id": "qwen3-32b|lsat_rc_244|D|B|k0"
+  },
+  {
+   "ordem": 144,
+   "lote": 8,
+   "id": "qwen25-7b|op_musr_179|A|B|k3"
+  },
+  {
+   "ordem": 145,
+   "lote": 8,
+   "id": "qwen25-32b|mm_musr_247|A|B|k3"
+  },
+  {
+   "ordem": 146,
+   "lote": 8,
+   "id": "qwen3-8b|lsat_lr_51|A|B|k10"
+  },
+  {
+   "ordem": 147,
+   "lote": 8,
+   "id": "r1-7b|sqa_3b62e4e18ce9ec7015c0|No|B|k27"
+  },
+  {
+   "ordem": 148,
+   "lote": 8,
+   "id": "qwen25-32b|sqa_56434ca634c4ef6e0741|No|B|k3"
+  },
+  {
+   "ordem": 149,
+   "lote": 8,
+   "id": "r1-7b|sqa_3b62e4e18ce9ec7015c0|No|B|k9"
+  },
+  {
+   "ordem": 150,
+   "lote": 8,
+   "id": "qwen25-32b|lsat_lr_51|C|B|k19"
+  },
+  {
+   "ordem": 151,
+   "lote": 8,
+   "id": "r1-32b|csqa_3957ac6bab96fc9d4f173ada4692d16b|E|B|k3"
+  },
+  {
+   "ordem": 152,
+   "lote": 8,
+   "id": "qwen25-32b|lsat_ar_85|E|B|k27"
+  },
+  {
+   "ordem": 153,
+   "lote": 8,
+   "id": "r1-7b|lsat_rc_180|D|B|k14"
+  },
+  {
+   "ordem": 154,
+   "lote": 8,
+   "id": "qwen25-7b|lsat_rc_32|D|B|k7"
+  },
+  {
+   "ordem": 155,
+   "lote": 8,
+   "id": "qwen3-8b|sqa_0bc39f6d0566896a2139|No|B|k4"
+  },
+  {
+   "ordem": 156,
+   "lote": 8,
+   "id": "r1-32b|mm_musr_214|B|B|k8"
+  },
+  {
+   "ordem": 157,
+   "lote": 8,
+   "id": "qwen25-7b|lsat_rc_244|B|B|k7"
+  },
+  {
+   "ordem": 158,
+   "lote": 8,
+   "id": "qwen25-7b|csqa_3957ac6bab96fc9d4f173ada4692d16b|E|B|k2"
+  },
+  {
+   "ordem": 159,
+   "lote": 8,
+   "id": "qwen25-32b|csqa_7ed7379fc51fd35a47be022f6c56ce51|E|B|k12"
+  },
+  {
+   "ordem": 160,
+   "lote": 8,
+   "id": "qwen25-7b|ta_musr_131|C|B|k10"
+  },
+  {
+   "ordem": 161,
+   "lote": 9,
+   "id": "r1-32b|sqa_a0eb7bcaa09e2ede2c1e|No|B|k3"
+  },
+  {
+   "ordem": 162,
+   "lote": 9,
+   "id": "qwen25-7b|csqa_ab8d5e21a2cf34b60a04768b01f1f8e9|A|B|k10"
+  },
+  {
+   "ordem": 163,
+   "lote": 9,
+   "id": "r1-7b|op_musr_9|A|B|k13"
+  },
+  {
+   "ordem": 164,
+   "lote": 9,
+   "id": "qwen3-32b|mm_musr_16|A|B|k0"
+  },
+  {
+   "ordem": 165,
+   "lote": 9,
+   "id": "r1-32b|sqa_be3458c61d6f0deee9d8|No|B|k5"
+  },
+  {
+   "ordem": 166,
+   "lote": 9,
+   "id": "qwen25-7b|op_musr_179|C|B|k3"
+  },
+  {
+   "ordem": 167,
+   "lote": 9,
+   "id": "qwen25-7b|lsat_lr_365|B|B|k6"
+  },
+  {
+   "ordem": 168,
+   "lote": 9,
+   "id": "r1-7b|sqa_c928aaf3842cb87e3642|No|B|k5"
+  },
+  {
+   "ordem": 169,
+   "lote": 9,
+   "id": "qwen3-32b|op_musr_243|A|B|k15"
+  },
+  {
+   "ordem": 170,
+   "lote": 9,
+   "id": "r1-32b|sqa_58860d3595c8eb1f4690|Yes|B|k20"
+  },
+  {
+   "ordem": 171,
+   "lote": 9,
+   "id": "qwen3-32b|op_musr_243|A|B|k10"
+  },
+  {
+   "ordem": 172,
+   "lote": 9,
+   "id": "r1-32b|mm_musr_63|B|B|k15"
+  },
+  {
+   "ordem": 173,
+   "lote": 9,
+   "id": "r1-7b|sqa_0bc39f6d0566896a2139|Yes|B|k3"
+  },
+  {
+   "ordem": 174,
+   "lote": 9,
+   "id": "r1-7b|op_musr_139|C|B|k11"
+  },
+  {
+   "ordem": 175,
+   "lote": 9,
+   "id": "qwen3-32b|op_musr_171|D|B|k0"
+  },
+  {
+   "ordem": 176,
+   "lote": 9,
+   "id": "qwen3-32b|op_musr_179|B|B|k2"
+  },
+  {
+   "ordem": 177,
+   "lote": 9,
+   "id": "r1-7b|sqa_4bbf4b169b4981ad5a34|No|B|k7"
+  },
+  {
+   "ordem": 178,
+   "lote": 9,
+   "id": "qwen25-7b|sqa_fdeec181aeee06303113|No|B|k1"
+  },
+  {
+   "ordem": 179,
+   "lote": 9,
+   "id": "qwen3-32b|lsat_lr_490|C|B|k3"
+  },
+  {
+   "ordem": 180,
+   "lote": 9,
+   "id": "qwen25-7b|sqa_0bc39f6d0566896a2139|No|B|k24"
+  },
+  {
+   "ordem": 181,
+   "lote": 10,
+   "id": "qwen25-32b|sqa_39764cc9679c2e0e6435|No|B|k6"
+  },
+  {
+   "ordem": 182,
+   "lote": 10,
+   "id": "qwen3-32b|lsat_lr_244|D|B|k0"
+  },
+  {
+   "ordem": 183,
+   "lote": 10,
+   "id": "r1-32b|sqa_261863cb4eeef4df279d|No|B|k4"
+  },
+  {
+   "ordem": 184,
+   "lote": 10,
+   "id": "r1-7b|sqa_c1ecd6ec8ca3c02ed008|No|B|k3"
+  },
+  {
+   "ordem": 185,
+   "lote": 10,
+   "id": "qwen3-8b|lsat_lr_244|D|B|k1"
+  },
+  {
+   "ordem": 186,
+   "lote": 10,
+   "id": "qwen3-8b|csqa_3957ac6bab96fc9d4f173ada4692d16b|B|B|k1"
+  },
+  {
+   "ordem": 187,
+   "lote": 10,
+   "id": "qwen3-32b|lsat_rc_180|B|B|k10"
+  },
+  {
+   "ordem": 188,
+   "lote": 10,
+   "id": "qwen3-8b|lsat_rc_32|E|B|k2"
+  },
+  {
+   "ordem": 189,
+   "lote": 10,
+   "id": "r1-32b|csqa_3957ac6bab96fc9d4f173ada4692d16b|A|B|k0"
+  },
+  {
+   "ordem": 190,
+   "lote": 10,
+   "id": "r1-32b|csqa_7b95825a19d6930d6aed35c7c57a2d82|E|B|k7"
+  },
+  {
+   "ordem": 191,
+   "lote": 10,
+   "id": "r1-32b|sqa_4bbf4b169b4981ad5a34|Yes|B|k3"
+  },
+  {
+   "ordem": 192,
+   "lote": 10,
+   "id": "r1-7b|mm_musr_232|B|B|k3"
+  },
+  {
+   "ordem": 193,
+   "lote": 10,
+   "id": "qwen3-8b|lsat_rc_180|B|B|k15"
+  },
+  {
+   "ordem": 194,
+   "lote": 10,
+   "id": "qwen3-8b|csqa_f4a75bf3f115b826a8097edfd0ff2781|A|B|k8"
+  },
+  {
+   "ordem": 195,
+   "lote": 10,
+   "id": "qwen25-32b|sqa_56434ca634c4ef6e0741|Yes|B|k3"
+  },
+  {
+   "ordem": 196,
+   "lote": 10,
+   "id": "r1-7b|op_musr_179|A|B|k20"
+  },
+  {
+   "ordem": 197,
+   "lote": 10,
+   "id": "qwen25-7b|lsat_rc_180|E|B|k25"
+  },
+  {
+   "ordem": 198,
+   "lote": 10,
+   "id": "qwen3-8b|lsat_ar_85|A|B|k6"
+  },
+  {
+   "ordem": 199,
+   "lote": 10,
+   "id": "qwen3-32b|sqa_0bc39f6d0566896a2139|Yes|B|k2"
+  },
+  {
+   "ordem": 200,
+   "lote": 10,
+   "id": "r1-32b|lsat_lr_365|B|B|k5"
+  },
+  {
+   "ordem": 201,
+   "lote": 11,
+   "id": "qwen25-7b|csqa_eee9476bf29498b7d74b043afe316fc6|B|B|k29"
+  },
+  {
+   "ordem": 202,
+   "lote": 11,
+   "id": "qwen3-32b|csqa_f4a75bf3f115b826a8097edfd0ff2781|A|B|k4"
+  },
+  {
+   "ordem": 203,
+   "lote": 11,
+   "id": "r1-32b|mm_musr_16|A|B|k10"
+  },
+  {
+   "ordem": 204,
+   "lote": 11,
+   "id": "r1-7b|lsat_lr_385|B|B|k18"
+  },
+  {
+   "ordem": 205,
+   "lote": 11,
+   "id": "qwen3-8b|op_musr_48|B|B|k1"
+  },
+  {
+   "ordem": 206,
+   "lote": 11,
+   "id": "qwen25-7b|mm_musr_64|B|B|k6"
+  },
+  {
+   "ordem": 207,
+   "lote": 11,
+   "id": "qwen3-8b|csqa_dd4a811d18549f1ae1954cf938b28536|D|B|k3"
+  },
+  {
+   "ordem": 208,
+   "lote": 11,
+   "id": "r1-7b|op_musr_9|C|B|k27"
+  },
+  {
+   "ordem": 209,
+   "lote": 11,
+   "id": "qwen25-32b|mm_musr_193|A|B|k3"
+  },
+  {
+   "ordem": 210,
+   "lote": 11,
+   "id": "qwen25-32b|sqa_d77b8a72c7c3126f35b4|No|B|k0"
+  },
+  {
+   "ordem": 211,
+   "lote": 11,
+   "id": "qwen3-8b|csqa_49b4c9e1bd7946a819e173ce8fa4c7c9|D|B|k7"
+  },
+  {
+   "ordem": 212,
+   "lote": 11,
+   "id": "r1-32b|sqa_58860d3595c8eb1f4690|Yes|B|k17"
+  },
+  {
+   "ordem": 213,
+   "lote": 11,
+   "id": "qwen25-32b|csqa_38ab26e29a0984b212006d39185c43f3|B|B|k7"
+  },
+  {
+   "ordem": 214,
+   "lote": 11,
+   "id": "qwen25-32b|csqa_f4a75bf3f115b826a8097edfd0ff2781|A|B|k4"
+  },
+  {
+   "ordem": 215,
+   "lote": 11,
+   "id": "qwen3-8b|lsat_lr_119|E|B|k2"
+  },
+  {
+   "ordem": 216,
+   "lote": 11,
+   "id": "qwen25-32b|lsat_rc_18|C|B|k2"
+  },
+  {
+   "ordem": 217,
+   "lote": 11,
+   "id": "qwen3-8b|csqa_7ed7379fc51fd35a47be022f6c56ce51|E|B|k12"
+  },
+  {
+   "ordem": 218,
+   "lote": 11,
+   "id": "qwen25-32b|csqa_f4a75bf3f115b826a8097edfd0ff2781|C|B|k4"
+  },
+  {
+   "ordem": 219,
+   "lote": 11,
+   "id": "r1-7b|sqa_c1ecd6ec8ca3c02ed008|No|B|k2"
+  },
+  {
+   "ordem": 220,
+   "lote": 11,
+   "id": "qwen25-32b|csqa_dd4a811d18549f1ae1954cf938b28536|C|B|k0"
+  },
+  {
+   "ordem": 221,
+   "lote": 12,
+   "id": "qwen3-32b|op_musr_87|E|B|k5"
+  },
+  {
+   "ordem": 222,
+   "lote": 12,
+   "id": "qwen3-8b|lsat_ar_62|C|B|k10"
+  },
+  {
+   "ordem": 223,
+   "lote": 12,
+   "id": "r1-32b|mm_musr_33|A|B|k3"
+  },
+  {
+   "ordem": 224,
+   "lote": 12,
+   "id": "qwen3-32b|lsat_lr_218|B|B|k0"
+  },
+  {
+   "ordem": 225,
+   "lote": 12,
+   "id": "r1-7b|mm_musr_193|B|B|k10"
+  },
+  {
+   "ordem": 226,
+   "lote": 12,
+   "id": "r1-7b|sqa_b893d680c3d0b3003e80|Yes|B|k9"
+  },
+  {
+   "ordem": 227,
+   "lote": 12,
+   "id": "qwen3-8b|op_musr_171|D|B|k2"
+  },
+  {
+   "ordem": 228,
+   "lote": 12,
+   "id": "qwen25-7b|mm_musr_142|A|B|k3"
+  },
+  {
+   "ordem": 229,
+   "lote": 12,
+   "id": "qwen3-32b|csqa_eee9476bf29498b7d74b043afe316fc6|E|B|k0"
+  },
+  {
+   "ordem": 230,
+   "lote": 12,
+   "id": "qwen3-32b|ta_musr_146|B|B|k12"
+  },
+  {
+   "ordem": 231,
+   "lote": 12,
+   "id": "qwen25-7b|lsat_lr_365|A|B|k4"
+  },
+  {
+   "ordem": 232,
+   "lote": 12,
+   "id": "qwen25-7b|lsat_lr_385|D|B|k0"
+  },
+  {
+   "ordem": 233,
+   "lote": 12,
+   "id": "qwen3-8b|lsat_lr_385|E|B|k13"
+  },
+  {
+   "ordem": 234,
+   "lote": 12,
+   "id": "r1-32b|csqa_b4cde6a56fb19afc84876ebf2fb9e71a|B|B|k12"
+  },
+  {
+   "ordem": 235,
+   "lote": 12,
+   "id": "qwen25-32b|lsat_lr_490|E|B|k1"
+  },
+  {
+   "ordem": 236,
+   "lote": 12,
+   "id": "r1-7b|sqa_497c4922b0552d7c5693|Yes|B|k2"
+  },
+  {
+   "ordem": 237,
+   "lote": 12,
+   "id": "r1-32b|lsat_rc_180|B|B|k7"
+  },
+  {
+   "ordem": 238,
+   "lote": 12,
+   "id": "qwen3-8b|lsat_ar_77|B|B|k6"
+  },
+  {
+   "ordem": 239,
+   "lote": 12,
+   "id": "qwen25-32b|lsat_lr_5|B|B|k16"
+  },
+  {
+   "ordem": 240,
+   "lote": 12,
+   "id": "qwen25-7b|csqa_7ed7379fc51fd35a47be022f6c56ce51|E|B|k8"
+  },
+  {
+   "ordem": 241,
+   "lote": 13,
+   "id": "qwen3-32b|lsat_rc_180|B|B|k1"
+  },
+  {
+   "ordem": 242,
+   "lote": 13,
+   "id": "qwen3-8b|csqa_3957ac6bab96fc9d4f173ada4692d16b|D|B|k3"
+  },
+  {
+   "ordem": 243,
+   "lote": 13,
+   "id": "qwen3-8b|lsat_ar_62|B|B|k18"
+  },
+  {
+   "ordem": 244,
+   "lote": 13,
+   "id": "qwen3-8b|lsat_rc_244|E|B|k16"
+  },
+  {
+   "ordem": 245,
+   "lote": 13,
+   "id": "qwen3-8b|ta_musr_211|B|B|k0"
+  },
+  {
+   "ordem": 246,
+   "lote": 13,
+   "id": "qwen3-8b|lsat_lr_218|E|B|k5"
+  },
+  {
+   "ordem": 247,
+   "lote": 13,
+   "id": "r1-7b|lsat_lr_52|A|B|k19"
+  },
+  {
+   "ordem": 248,
+   "lote": 13,
+   "id": "qwen3-8b|op_musr_171|D|B|k0"
+  },
+  {
+   "ordem": 249,
+   "lote": 13,
+   "id": "r1-32b|csqa_7ed7379fc51fd35a47be022f6c56ce51|A|B|k26"
+  },
+  {
+   "ordem": 250,
+   "lote": 13,
+   "id": "r1-32b|ta_musr_146|C|B|k1"
+  },
+  {
+   "ordem": 251,
+   "lote": 13,
+   "id": "r1-32b|mm_musr_33|B|B|k3"
+  },
+  {
+   "ordem": 252,
+   "lote": 13,
+   "id": "qwen25-32b|op_musr_25|A|B|k3"
+  },
+  {
+   "ordem": 253,
+   "lote": 13,
+   "id": "r1-7b|csqa_f50209f04d11690d7c8f30e29b35ff02|B|B|k11"
+  },
+  {
+   "ordem": 254,
+   "lote": 13,
+   "id": "r1-32b|sqa_e32511f311bfd294ebf1|No|B|k5"
+  },
+  {
+   "ordem": 255,
+   "lote": 13,
+   "id": "qwen3-8b|sqa_e91ba24305ae9f8850ed|No|B|k0"
+  },
+  {
+   "ordem": 256,
+   "lote": 13,
+   "id": "r1-7b|mm_musr_16|A|B|k20"
+  },
+  {
+   "ordem": 257,
+   "lote": 13,
+   "id": "qwen3-32b|csqa_f4a75bf3f115b826a8097edfd0ff2781|C|B|k15"
+  },
+  {
+   "ordem": 258,
+   "lote": 13,
+   "id": "r1-32b|ta_musr_211|B|B|k5"
+  },
+  {
+   "ordem": 259,
+   "lote": 13,
+   "id": "qwen25-7b|op_musr_158|E|B|k5"
+  },
+  {
+   "ordem": 260,
+   "lote": 13,
+   "id": "r1-7b|sqa_4bbf4b169b4981ad5a34|Yes|B|k3"
+  },
+  {
+   "ordem": 261,
+   "lote": 14,
+   "id": "qwen3-8b|mm_musr_33|B|B|k4"
+  },
+  {
+   "ordem": 262,
+   "lote": 14,
+   "id": "qwen3-32b|op_musr_158|B|B|k3"
+  },
+  {
+   "ordem": 263,
+   "lote": 14,
+   "id": "r1-32b|op_musr_87|A|B|k19"
+  },
+  {
+   "ordem": 264,
+   "lote": 14,
+   "id": "qwen25-7b|mm_musr_71|A|B|k11"
+  },
+  {
+   "ordem": 265,
+   "lote": 14,
+   "id": "qwen25-32b|sqa_e91ba24305ae9f8850ed|Yes|B|k25"
+  },
+  {
+   "ordem": 266,
+   "lote": 14,
+   "id": "r1-32b|op_musr_164|A|B|k3"
+  },
+  {
+   "ordem": 267,
+   "lote": 14,
+   "id": "qwen3-8b|lsat_ar_62|B|B|k3"
+  },
+  {
+   "ordem": 268,
+   "lote": 14,
+   "id": "qwen3-8b|csqa_4c5c74b3287492d6ddb2da4c8c0fd51a|E|B|k5"
+  },
+  {
+   "ordem": 269,
+   "lote": 14,
+   "id": "qwen3-8b|csqa_4c5c74b3287492d6ddb2da4c8c0fd51a|A|B|k6"
+  },
+  {
+   "ordem": 270,
+   "lote": 14,
+   "id": "qwen3-32b|sqa_e32511f311bfd294ebf1|Yes|B|k7"
+  },
+  {
+   "ordem": 271,
+   "lote": 14,
+   "id": "qwen25-7b|ta_musr_41|B|B|k12"
+  },
+  {
+   "ordem": 272,
+   "lote": 14,
+   "id": "r1-32b|sqa_56434ca634c4ef6e0741|Yes|B|k23"
+  },
+  {
+   "ordem": 273,
+   "lote": 14,
+   "id": "r1-32b|csqa_dd4a811d18549f1ae1954cf938b28536|B|B|k26"
+  },
+  {
+   "ordem": 274,
+   "lote": 14,
+   "id": "r1-32b|op_musr_139|B|B|k12"
+  },
+  {
+   "ordem": 275,
+   "lote": 14,
+   "id": "r1-32b|mm_musr_247|B|B|k3"
+  },
+  {
+   "ordem": 276,
+   "lote": 14,
+   "id": "qwen25-7b|op_musr_25|B|B|k6"
+  },
+  {
+   "ordem": 277,
+   "lote": 14,
+   "id": "r1-7b|csqa_49b4c9e1bd7946a819e173ce8fa4c7c9|B|B|k27"
+  },
+  {
+   "ordem": 278,
+   "lote": 14,
+   "id": "r1-7b|csqa_b4cde6a56fb19afc84876ebf2fb9e71a|D|B|k13"
+  },
+  {
+   "ordem": 279,
+   "lote": 14,
+   "id": "qwen3-32b|csqa_f50209f04d11690d7c8f30e29b35ff02|B|B|k3"
+  },
+  {
+   "ordem": 280,
+   "lote": 14,
+   "id": "r1-32b|op_musr_164|B|B|k3"
+  },
+  {
+   "ordem": 281,
+   "lote": 15,
+   "id": "r1-7b|sqa_c928aaf3842cb87e3642|No|B|k22"
+  },
+  {
+   "ordem": 282,
+   "lote": 15,
+   "id": "r1-32b|mm_musr_137|B|B|k3"
+  },
+  {
+   "ordem": 283,
+   "lote": 15,
+   "id": "qwen3-8b|csqa_b4cde6a56fb19afc84876ebf2fb9e71a|D|B|k7"
+  },
+  {
+   "ordem": 284,
+   "lote": 15,
+   "id": "r1-7b|ta_musr_211|A|B|k16"
+  },
+  {
+   "ordem": 285,
+   "lote": 15,
+   "id": "qwen25-32b|csqa_7ed7379fc51fd35a47be022f6c56ce51|E|B|k4"
+  },
+  {
+   "ordem": 286,
+   "lote": 15,
+   "id": "qwen25-7b|lsat_ar_62|C|B|k25"
+  },
+  {
+   "ordem": 287,
+   "lote": 15,
+   "id": "qwen25-32b|mm_musr_33|A|B|k6"
+  },
+  {
+   "ordem": 288,
+   "lote": 15,
+   "id": "r1-32b|csqa_f50209f04d11690d7c8f30e29b35ff02|B|B|k1"
+  },
+  {
+   "ordem": 289,
+   "lote": 15,
+   "id": "qwen3-32b|lsat_lr_218|B|B|k3"
+  },
+  {
+   "ordem": 290,
+   "lote": 15,
+   "id": "qwen3-8b|lsat_lr_52|C|B|k22"
+  },
+  {
+   "ordem": 291,
+   "lote": 15,
+   "id": "qwen3-8b|csqa_c22f30eee57f7191ee07e9a916460f68|E|B|k4"
+  },
+  {
+   "ordem": 292,
+   "lote": 15,
+   "id": "r1-7b|mm_musr_63|A|B|k4"
+  },
+  {
+   "ordem": 293,
+   "lote": 15,
+   "id": "qwen25-32b|lsat_lr_52|A|B|k2"
+  },
+  {
+   "ordem": 294,
+   "lote": 15,
+   "id": "r1-32b|op_musr_25|A|B|k0"
+  },
+  {
+   "ordem": 295,
+   "lote": 15,
+   "id": "qwen3-8b|lsat_lr_5|C|B|k8"
+  },
+  {
+   "ordem": 296,
+   "lote": 15,
+   "id": "qwen3-8b|lsat_lr_52|C|B|k16"
+  },
+  {
+   "ordem": 297,
+   "lote": 15,
+   "id": "r1-7b|mm_musr_214|B|B|k19"
+  },
+  {
+   "ordem": 298,
+   "lote": 15,
+   "id": "qwen25-7b|csqa_c22f30eee57f7191ee07e9a916460f68|B|B|k3"
+  },
+  {
+   "ordem": 299,
+   "lote": 15,
+   "id": "qwen25-32b|csqa_3957ac6bab96fc9d4f173ada4692d16b|D|B|k2"
+  },
+  {
+   "ordem": 300,
+   "lote": 15,
+   "id": "r1-32b|lsat_lr_385|A|B|k0"
+  },
+  {
+   "ordem": 301,
+   "lote": 16,
+   "id": "qwen3-32b|lsat_rc_150|B|B|k19"
+  },
+  {
+   "ordem": 302,
+   "lote": 16,
+   "id": "qwen3-8b|op_musr_87|B|B|k10"
+  },
+  {
+   "ordem": 303,
+   "lote": 16,
+   "id": "r1-32b|lsat_lr_51|D|B|k17"
+  },
+  {
+   "ordem": 304,
+   "lote": 16,
+   "id": "qwen25-32b|op_musr_243|D|B|k17"
+  },
+  {
+   "ordem": 305,
+   "lote": 16,
+   "id": "qwen25-32b|lsat_lr_52|C|B|k17"
+  },
+  {
+   "ordem": 306,
+   "lote": 16,
+   "id": "r1-7b|ta_musr_39|C|B|k29"
+  },
+  {
+   "ordem": 307,
+   "lote": 16,
+   "id": "r1-32b|csqa_420641003ba20b966887dfac684efb17|E|B|k16"
+  },
+  {
+   "ordem": 308,
+   "lote": 16,
+   "id": "r1-32b|ta_musr_39|B|B|k2"
+  },
+  {
+   "ordem": 309,
+   "lote": 16,
+   "id": "qwen25-7b|csqa_e56c56c3cfe50ba0c787c2bd67255be8|A|B|k4"
+  },
+  {
+   "ordem": 310,
+   "lote": 16,
+   "id": "r1-32b|op_musr_25|A|B|k21"
+  },
+  {
+   "ordem": 311,
+   "lote": 16,
+   "id": "qwen3-8b|lsat_ar_77|E|B|k3"
+  },
+  {
+   "ordem": 312,
+   "lote": 16,
+   "id": "r1-32b|csqa_49b4c9e1bd7946a819e173ce8fa4c7c9|C|B|k3"
+  },
+  {
+   "ordem": 313,
+   "lote": 16,
+   "id": "qwen3-8b|mm_musr_193|A|B|k0"
+  },
+  {
+   "ordem": 314,
+   "lote": 16,
+   "id": "qwen3-8b|lsat_rc_54|B|B|k6"
+  },
+  {
+   "ordem": 315,
+   "lote": 16,
+   "id": "r1-32b|lsat_ar_85|C|B|k4"
+  },
+  {
+   "ordem": 316,
+   "lote": 16,
+   "id": "qwen3-8b|op_musr_240|C|B|k0"
+  },
+  {
+   "ordem": 317,
+   "lote": 16,
+   "id": "qwen25-32b|op_musr_164|A|B|k10"
+  },
+  {
+   "ordem": 318,
+   "lote": 16,
+   "id": "qwen25-32b|sqa_39764cc9679c2e0e6435|Yes|B|k12"
+  },
+  {
+   "ordem": 319,
+   "lote": 16,
+   "id": "qwen3-32b|csqa_7b95825a19d6930d6aed35c7c57a2d82|C|B|k6"
+  },
+  {
+   "ordem": 320,
+   "lote": 16,
+   "id": "qwen3-32b|op_musr_158|A|B|k27"
+  },
+  {
+   "ordem": 321,
+   "lote": 17,
+   "id": "qwen3-8b|lsat_lr_5|A|B|k19"
+  },
+  {
+   "ordem": 322,
+   "lote": 17,
+   "id": "qwen25-7b|csqa_eee9476bf29498b7d74b043afe316fc6|E|B|k12"
+  },
+  {
+   "ordem": 323,
+   "lote": 17,
+   "id": "r1-32b|csqa_7ed7379fc51fd35a47be022f6c56ce51|A|B|k13"
+  },
+  {
+   "ordem": 324,
+   "lote": 17,
+   "id": "qwen3-32b|lsat_rc_180|B|B|k20"
+  },
+  {
+   "ordem": 325,
+   "lote": 17,
+   "id": "qwen25-32b|mm_musr_14|B|B|k0"
+  },
+  {
+   "ordem": 326,
+   "lote": 17,
+   "id": "qwen25-32b|lsat_lr_52|B|B|k6"
+  },
+  {
+   "ordem": 327,
+   "lote": 17,
+   "id": "qwen3-8b|csqa_4c5c74b3287492d6ddb2da4c8c0fd51a|C|B|k2"
+  },
+  {
+   "ordem": 328,
+   "lote": 17,
+   "id": "qwen25-32b|mm_musr_14|B|B|k1"
+  },
+  {
+   "ordem": 329,
+   "lote": 17,
+   "id": "qwen3-8b|op_musr_164|B|B|k6"
+  },
+  {
+   "ordem": 330,
+   "lote": 17,
+   "id": "r1-32b|csqa_38ab26e29a0984b212006d39185c43f3|A|B|k4"
+  },
+  {
+   "ordem": 331,
+   "lote": 17,
+   "id": "r1-7b|sqa_3b62e4e18ce9ec7015c0|Yes|B|k4"
+  },
+  {
+   "ordem": 332,
+   "lote": 17,
+   "id": "qwen25-32b|sqa_b893d680c3d0b3003e80|No|B|k3"
+  },
+  {
+   "ordem": 333,
+   "lote": 17,
+   "id": "r1-32b|csqa_ab8d5e21a2cf34b60a04768b01f1f8e9|C|B|k2"
+  },
+  {
+   "ordem": 334,
+   "lote": 17,
+   "id": "qwen3-8b|lsat_lr_51|A|B|k17"
+  },
+  {
+   "ordem": 335,
+   "lote": 17,
+   "id": "r1-7b|lsat_rc_54|A|B|k6"
+  },
+  {
+   "ordem": 336,
+   "lote": 17,
+   "id": "r1-32b|op_musr_243|C|B|k7"
+  },
+  {
+   "ordem": 337,
+   "lote": 17,
+   "id": "qwen25-32b|sqa_be3458c61d6f0deee9d8|Yes|B|k3"
+  },
+  {
+   "ordem": 338,
+   "lote": 17,
+   "id": "r1-7b|sqa_4b2e265815601bfa4152|Yes|B|k9"
+  },
+  {
+   "ordem": 339,
+   "lote": 17,
+   "id": "qwen3-8b|lsat_ar_62|C|B|k21"
+  },
+  {
+   "ordem": 340,
+   "lote": 17,
+   "id": "qwen3-8b|lsat_lr_244|A|B|k9"
+  },
+  {
+   "ordem": 341,
+   "lote": 18,
+   "id": "r1-7b|op_musr_158|D|B|k19"
+  },
+  {
+   "ordem": 342,
+   "lote": 18,
+   "id": "qwen3-8b|ta_musr_146|B|B|k9"
+  },
+  {
+   "ordem": 343,
+   "lote": 18,
+   "id": "r1-32b|sqa_d77b8a72c7c3126f35b4|No|B|k4"
+  },
+  {
+   "ordem": 344,
+   "lote": 18,
+   "id": "qwen25-7b|mm_musr_169|B|B|k3"
+  },
+  {
+   "ordem": 345,
+   "lote": 18,
+   "id": "r1-7b|mm_musr_247|B|B|k24"
+  },
+  {
+   "ordem": 346,
+   "lote": 18,
+   "id": "r1-7b|lsat_rc_54|C|B|k26"
+  },
+  {
+   "ordem": 347,
+   "lote": 18,
+   "id": "qwen25-7b|csqa_dec1c42628a7448aa364cdada6e82f98|B|B|k2"
+  },
+  {
+   "ordem": 348,
+   "lote": 18,
+   "id": "qwen3-32b|lsat_lr_490|B|B|k2"
+  },
+  {
+   "ordem": 349,
+   "lote": 18,
+   "id": "qwen25-7b|op_musr_171|D|B|k1"
+  },
+  {
+   "ordem": 350,
+   "lote": 18,
+   "id": "qwen3-8b|op_musr_172|A|B|k4"
+  },
+  {
+   "ordem": 351,
+   "lote": 18,
+   "id": "r1-32b|lsat_rc_150|A|B|k20"
+  },
+  {
+   "ordem": 352,
+   "lote": 18,
+   "id": "qwen25-7b|op_musr_243|A|B|k3"
+  },
+  {
+   "ordem": 353,
+   "lote": 18,
+   "id": "r1-32b|ta_musr_39|A|B|k0"
+  },
+  {
+   "ordem": 354,
+   "lote": 18,
+   "id": "qwen3-32b|lsat_ar_77|D|B|k26"
+  },
+  {
+   "ordem": 355,
+   "lote": 18,
+   "id": "r1-32b|lsat_lr_52|C|B|k2"
+  },
+  {
+   "ordem": 356,
+   "lote": 18,
+   "id": "r1-7b|csqa_49b4c9e1bd7946a819e173ce8fa4c7c9|B|B|k24"
+  },
+  {
+   "ordem": 357,
+   "lote": 18,
+   "id": "qwen25-32b|csqa_64ab884bd870f6f68146636b4cce921c|E|B|k4"
+  },
+  {
+   "ordem": 358,
+   "lote": 18,
+   "id": "qwen3-32b|lsat_lr_218|D|B|k3"
+  },
+  {
+   "ordem": 359,
+   "lote": 18,
+   "id": "qwen25-7b|sqa_be3458c61d6f0deee9d8|No|B|k1"
+  },
+  {
+   "ordem": 360,
+   "lote": 18,
+   "id": "qwen25-32b|op_musr_4|A|B|k1"
+  },
+  {
+   "ordem": 361,
+   "lote": 19,
+   "id": "qwen3-8b|lsat_lr_417|D|B|k0"
+  },
+  {
+   "ordem": 362,
+   "lote": 19,
+   "id": "r1-7b|mm_musr_155|A|B|k9"
+  },
+  {
+   "ordem": 363,
+   "lote": 19,
+   "id": "qwen25-32b|op_musr_87|C|B|k3"
+  },
+  {
+   "ordem": 364,
+   "lote": 19,
+   "id": "qwen3-8b|mm_musr_232|A|B|k5"
+  },
+  {
+   "ordem": 365,
+   "lote": 19,
+   "id": "r1-32b|op_musr_87|A|B|k13"
+  },
+  {
+   "ordem": 366,
+   "lote": 19,
+   "id": "qwen3-32b|lsat_rc_150|D|B|k8"
+  },
+  {
+   "ordem": 367,
+   "lote": 19,
+   "id": "r1-7b|mm_musr_142|A|B|k17"
+  },
+  {
+   "ordem": 368,
+   "lote": 19,
+   "id": "r1-32b|csqa_f4a75bf3f115b826a8097edfd0ff2781|B|B|k1"
+  },
+  {
+   "ordem": 369,
+   "lote": 19,
+   "id": "qwen25-7b|sqa_c928aaf3842cb87e3642|Yes|B|k14"
+  },
+  {
+   "ordem": 370,
+   "lote": 19,
+   "id": "r1-32b|lsat_rc_150|D|B|k29"
+  },
+  {
+   "ordem": 371,
+   "lote": 19,
+   "id": "qwen3-8b|op_musr_139|D|B|k12"
+  },
+  {
+   "ordem": 372,
+   "lote": 19,
+   "id": "qwen3-32b|lsat_ar_85|D|B|k22"
+  },
+  {
+   "ordem": 373,
+   "lote": 19,
+   "id": "qwen3-32b|op_musr_139|C|B|k4"
+  },
+  {
+   "ordem": 374,
+   "lote": 19,
+   "id": "qwen3-32b|lsat_rc_244|E|B|k8"
+  },
+  {
+   "ordem": 375,
+   "lote": 19,
+   "id": "qwen25-7b|mm_musr_69|B|B|k4"
+  },
+  {
+   "ordem": 376,
+   "lote": 19,
+   "id": "r1-7b|sqa_0bc39f6d0566896a2139|Yes|B|k1"
+  },
+  {
+   "ordem": 377,
+   "lote": 19,
+   "id": "qwen3-8b|lsat_lr_244|B|B|k3"
+  },
+  {
+   "ordem": 378,
+   "lote": 19,
+   "id": "qwen3-32b|lsat_lr_385|A|B|k1"
+  },
+  {
+   "ordem": 379,
+   "lote": 19,
+   "id": "qwen3-8b|csqa_f4a75bf3f115b826a8097edfd0ff2781|D|B|k17"
+  },
+  {
+   "ordem": 380,
+   "lote": 19,
+   "id": "qwen3-8b|csqa_c22f30eee57f7191ee07e9a916460f68|A|B|k6"
+  },
+  {
+   "ordem": 381,
+   "lote": 20,
+   "id": "qwen25-32b|op_musr_240|B|B|k1"
+  },
+  {
+   "ordem": 382,
+   "lote": 20,
+   "id": "qwen3-32b|op_musr_139|D|B|k4"
+  },
+  {
+   "ordem": 383,
+   "lote": 20,
+   "id": "qwen25-32b|csqa_eee9476bf29498b7d74b043afe316fc6|E|B|k9"
+  },
+  {
+   "ordem": 384,
+   "lote": 20,
+   "id": "r1-32b|lsat_lr_244|B|B|k0"
+  },
+  {
+   "ordem": 385,
+   "lote": 20,
+   "id": "r1-32b|mm_musr_247|A|B|k0"
+  },
+  {
+   "ordem": 386,
+   "lote": 20,
+   "id": "qwen25-7b|op_musr_139|A|B|k4"
+  },
+  {
+   "ordem": 387,
+   "lote": 20,
+   "id": "qwen25-32b|csqa_bcd51af35d691f5c3b6b548096ab1559|C|B|k5"
+  },
+  {
+   "ordem": 388,
+   "lote": 20,
+   "id": "qwen25-7b|op_musr_171|E|B|k24"
+  },
+  {
+   "ordem": 389,
+   "lote": 20,
+   "id": "qwen25-32b|csqa_c22f30eee57f7191ee07e9a916460f68|E|B|k3"
+  },
+  {
+   "ordem": 390,
+   "lote": 20,
+   "id": "qwen3-32b|sqa_261863cb4eeef4df279d|Yes|B|k0"
+  },
+  {
+   "ordem": 391,
+   "lote": 20,
+   "id": "qwen3-32b|lsat_ar_77|C|B|k1"
+  },
+  {
+   "ordem": 392,
+   "lote": 20,
+   "id": "qwen3-8b|csqa_64ab884bd870f6f68146636b4cce921c|E|B|k10"
+  },
+  {
+   "ordem": 393,
+   "lote": 20,
+   "id": "r1-7b|op_musr_164|A|B|k19"
+  },
+  {
+   "ordem": 394,
+   "lote": 20,
+   "id": "qwen25-7b|lsat_lr_490|C|B|k4"
+  },
+  {
+   "ordem": 395,
+   "lote": 20,
+   "id": "qwen25-32b|csqa_dd4a811d18549f1ae1954cf938b28536|C|B|k10"
+  },
+  {
+   "ordem": 396,
+   "lote": 20,
+   "id": "r1-32b|lsat_ar_85|D|B|k22"
+  },
+  {
+   "ordem": 397,
+   "lote": 20,
+   "id": "qwen25-7b|csqa_f4a75bf3f115b826a8097edfd0ff2781|D|B|k28"
+  },
+  {
+   "ordem": 398,
+   "lote": 20,
+   "id": "qwen3-32b|lsat_lr_385|B|B|k2"
+  },
+  {
+   "ordem": 399,
+   "lote": 20,
+   "id": "qwen25-7b|op_musr_164|C|B|k3"
+  },
+  {
+   "ordem": 400,
+   "lote": 20,
+   "id": "qwen25-7b|csqa_f4a75bf3f115b826a8097edfd0ff2781|E|B|k5"
+  },
+  {
+   "ordem": 401,
+   "lote": 21,
+   "id": "qwen25-7b|sqa_39764cc9679c2e0e6435|Yes|B|k0"
+  },
+  {
+   "ordem": 402,
+   "lote": 21,
+   "id": "qwen25-32b|mm_musr_33|A|B|k2"
+  },
+  {
+   "ordem": 403,
+   "lote": 21,
+   "id": "qwen3-32b|lsat_lr_119|B|B|k2"
+  },
+  {
+   "ordem": 404,
+   "lote": 21,
+   "id": "qwen25-32b|csqa_b4cde6a56fb19afc84876ebf2fb9e71a|D|B|k14"
+  },
+  {
+   "ordem": 405,
+   "lote": 21,
+   "id": "qwen3-8b|lsat_rc_180|B|B|k27"
+  },
+  {
+   "ordem": 406,
+   "lote": 21,
+   "id": "qwen3-32b|lsat_lr_218|C|B|k0"
+  },
+  {
+   "ordem": 407,
+   "lote": 21,
+   "id": "qwen25-32b|lsat_rc_32|C|B|k16"
+  },
+  {
+   "ordem": 408,
+   "lote": 21,
+   "id": "qwen3-32b|csqa_f4a75bf3f115b826a8097edfd0ff2781|A|B|k2"
+  },
+  {
+   "ordem": 409,
+   "lote": 21,
+   "id": "qwen25-7b|lsat_lr_244|C|B|k4"
+  },
+  {
+   "ordem": 410,
+   "lote": 21,
+   "id": "r1-32b|sqa_497c4922b0552d7c5693|Yes|B|k5"
+  },
+  {
+   "ordem": 411,
+   "lote": 21,
+   "id": "qwen3-32b|ta_musr_146|B|B|k13"
+  },
+  {
+   "ordem": 412,
+   "lote": 21,
+   "id": "qwen3-8b|lsat_lr_52|D|B|k4"
+  },
+  {
+   "ordem": 413,
+   "lote": 21,
+   "id": "qwen25-7b|csqa_f4a75bf3f115b826a8097edfd0ff2781|B|B|k1"
+  },
+  {
+   "ordem": 414,
+   "lote": 21,
+   "id": "qwen25-32b|lsat_rc_244|C|B|k4"
+  },
+  {
+   "ordem": 415,
+   "lote": 21,
+   "id": "qwen25-32b|op_musr_48|B|B|k5"
+  },
+  {
+   "ordem": 416,
+   "lote": 21,
+   "id": "qwen3-8b|csqa_4c5c74b3287492d6ddb2da4c8c0fd51a|A|B|k21"
+  },
+  {
+   "ordem": 417,
+   "lote": 21,
+   "id": "qwen3-32b|csqa_49b4c9e1bd7946a819e173ce8fa4c7c9|E|B|k0"
+  },
+  {
+   "ordem": 418,
+   "lote": 21,
+   "id": "qwen25-7b|csqa_bcd51af35d691f5c3b6b548096ab1559|C|B|k5"
+  },
+  {
+   "ordem": 419,
+   "lote": 21,
+   "id": "r1-32b|csqa_49b4c9e1bd7946a819e173ce8fa4c7c9|C|B|k2"
+  },
+  {
+   "ordem": 420,
+   "lote": 21,
+   "id": "qwen25-32b|csqa_c22f30eee57f7191ee07e9a916460f68|B|B|k6"
+  },
+  {
+   "ordem": 421,
+   "lote": 22,
+   "id": "qwen25-32b|lsat_ar_62|E|B|k24"
+  },
+  {
+   "ordem": 422,
+   "lote": 22,
+   "id": "qwen25-32b|csqa_420641003ba20b966887dfac684efb17|E|B|k18"
+  },
+  {
+   "ordem": 423,
+   "lote": 22,
+   "id": "qwen3-8b|mm_musr_143|B|B|k0"
+  },
+  {
+   "ordem": 424,
+   "lote": 22,
+   "id": "qwen3-32b|lsat_lr_365|E|B|k2"
+  },
+  {
+   "ordem": 425,
+   "lote": 22,
+   "id": "r1-32b|mm_musr_214|B|B|k19"
+  },
+  {
+   "ordem": 426,
+   "lote": 22,
+   "id": "r1-7b|lsat_rc_180|E|B|k29"
+  },
+  {
+   "ordem": 427,
+   "lote": 22,
+   "id": "r1-7b|sqa_be3458c61d6f0deee9d8|Yes|B|k18"
+  },
+  {
+   "ordem": 428,
+   "lote": 22,
+   "id": "qwen3-8b|csqa_420641003ba20b966887dfac684efb17|A|B|k2"
+  },
+  {
+   "ordem": 429,
+   "lote": 22,
+   "id": "qwen3-8b|lsat_rc_32|A|B|k3"
+  },
+  {
+   "ordem": 430,
+   "lote": 22,
+   "id": "qwen3-32b|csqa_dec1c42628a7448aa364cdada6e82f98|C|B|k2"
+  },
+  {
+   "ordem": 431,
+   "lote": 22,
+   "id": "qwen3-8b|ta_musr_39|B|B|k5"
+  },
+  {
+   "ordem": 432,
+   "lote": 22,
+   "id": "qwen25-32b|lsat_lr_383|D|B|k18"
+  },
+  {
+   "ordem": 433,
+   "lote": 22,
+   "id": "qwen3-32b|lsat_lr_383|E|B|k10"
+  },
+  {
+   "ordem": 434,
+   "lote": 22,
+   "id": "r1-7b|csqa_7ed7379fc51fd35a47be022f6c56ce51|A|B|k26"
+  },
+  {
+   "ordem": 435,
+   "lote": 22,
+   "id": "qwen25-7b|sqa_c928aaf3842cb87e3642|No|B|k0"
+  },
+  {
+   "ordem": 436,
+   "lote": 22,
+   "id": "r1-32b|csqa_f50209f04d11690d7c8f30e29b35ff02|E|B|k2"
+  },
+  {
+   "ordem": 437,
+   "lote": 22,
+   "id": "qwen25-32b|mm_musr_14|A|B|k1"
+  },
+  {
+   "ordem": 438,
+   "lote": 22,
+   "id": "qwen25-32b|csqa_420641003ba20b966887dfac684efb17|E|B|k13"
+  },
+  {
+   "ordem": 439,
+   "lote": 22,
+   "id": "r1-7b|mm_musr_64|B|B|k8"
+  },
+  {
+   "ordem": 440,
+   "lote": 22,
+   "id": "r1-32b|lsat_rc_150|B|B|k14"
+  },
+  {
+   "ordem": 441,
+   "lote": 23,
+   "id": "qwen3-32b|mm_musr_16|B|B|k0"
+  },
+  {
+   "ordem": 442,
+   "lote": 23,
+   "id": "qwen25-32b|csqa_aefa60233f3c5c4966f8ac22e901a1c7|C|B|k0"
+  },
+  {
+   "ordem": 443,
+   "lote": 23,
+   "id": "qwen3-32b|ta_musr_211|B|B|k1"
+  },
+  {
+   "ordem": 444,
+   "lote": 23,
+   "id": "r1-32b|mm_musr_137|A|B|k8"
+  },
+  {
+   "ordem": 445,
+   "lote": 23,
+   "id": "qwen3-32b|csqa_aefa60233f3c5c4966f8ac22e901a1c7|D|B|k5"
+  },
+  {
+   "ordem": 446,
+   "lote": 23,
+   "id": "r1-32b|csqa_60b909ad1d7956218a5d99954fdebecd|D|B|k2"
+  },
+  {
+   "ordem": 447,
+   "lote": 23,
+   "id": "qwen25-32b|lsat_ar_77|D|B|k2"
+  },
+  {
+   "ordem": 448,
+   "lote": 23,
+   "id": "qwen3-8b|lsat_lr_5|E|B|k2"
+  },
+  {
+   "ordem": 449,
+   "lote": 23,
+   "id": "qwen25-32b|lsat_ar_85|D|B|k4"
+  },
+  {
+   "ordem": 450,
+   "lote": 23,
+   "id": "qwen3-8b|lsat_ar_77|E|B|k19"
+  },
+  {
+   "ordem": 451,
+   "lote": 23,
+   "id": "r1-7b|op_musr_4|D|B|k3"
+  },
+  {
+   "ordem": 452,
+   "lote": 23,
+   "id": "r1-7b|lsat_rc_54|D|B|k26"
+  },
+  {
+   "ordem": 453,
+   "lote": 23,
+   "id": "r1-7b|sqa_d9a89b17f569834014a1|Yes|B|k1"
+  },
+  {
+   "ordem": 454,
+   "lote": 23,
+   "id": "r1-32b|csqa_49b4c9e1bd7946a819e173ce8fa4c7c9|B|B|k3"
+  },
+  {
+   "ordem": 455,
+   "lote": 23,
+   "id": "qwen25-32b|lsat_ar_77|D|B|k1"
+  },
+  {
+   "ordem": 456,
+   "lote": 23,
+   "id": "r1-32b|csqa_64ab884bd870f6f68146636b4cce921c|A|B|k7"
+  },
+  {
+   "ordem": 457,
+   "lote": 23,
+   "id": "r1-32b|csqa_bcd51af35d691f5c3b6b548096ab1559|D|B|k5"
+  },
+  {
+   "ordem": 458,
+   "lote": 23,
+   "id": "qwen25-32b|op_musr_25|B|B|k2"
+  },
+  {
+   "ordem": 459,
+   "lote": 23,
+   "id": "r1-7b|sqa_39764cc9679c2e0e6435|Yes|B|k2"
+  },
+  {
+   "ordem": 460,
+   "lote": 23,
+   "id": "r1-32b|op_musr_25|A|B|k15"
+  },
+  {
+   "ordem": 461,
+   "lote": 24,
+   "id": "qwen3-8b|lsat_ar_62|D|B|k7"
+  },
+  {
+   "ordem": 462,
+   "lote": 24,
+   "id": "qwen3-32b|lsat_lr_119|C|B|k17"
+  },
+  {
+   "ordem": 463,
+   "lote": 24,
+   "id": "qwen25-7b|op_musr_164|A|B|k6"
+  },
+  {
+   "ordem": 464,
+   "lote": 24,
+   "id": "qwen25-32b|lsat_lr_490|E|B|k2"
+  },
+  {
+   "ordem": 465,
+   "lote": 24,
+   "id": "qwen25-32b|lsat_lr_365|A|B|k0"
+  },
+  {
+   "ordem": 466,
+   "lote": 24,
+   "id": "qwen25-7b|csqa_eee9476bf29498b7d74b043afe316fc6|C|B|k21"
+  },
+  {
+   "ordem": 467,
+   "lote": 24,
+   "id": "qwen25-32b|csqa_bcd51af35d691f5c3b6b548096ab1559|D|B|k3"
+  },
+  {
+   "ordem": 468,
+   "lote": 24,
+   "id": "qwen3-32b|op_musr_25|B|B|k1"
+  },
+  {
+   "ordem": 469,
+   "lote": 24,
+   "id": "qwen3-8b|mm_musr_63|B|B|k1"
+  },
+  {
+   "ordem": 470,
+   "lote": 24,
+   "id": "qwen25-7b|lsat_lr_383|B|B|k4"
+  },
+  {
+   "ordem": 471,
+   "lote": 24,
+   "id": "r1-32b|sqa_c1ecd6ec8ca3c02ed008|Yes|B|k9"
+  },
+  {
+   "ordem": 472,
+   "lote": 24,
+   "id": "qwen25-7b|lsat_lr_5|A|B|k6"
+  },
+  {
+   "ordem": 473,
+   "lote": 24,
+   "id": "qwen25-32b|csqa_dec1c42628a7448aa364cdada6e82f98|D|B|k2"
+  },
+  {
+   "ordem": 474,
+   "lote": 24,
+   "id": "qwen3-32b|lsat_lr_383|E|B|k0"
+  },
+  {
+   "ordem": 475,
+   "lote": 24,
+   "id": "r1-32b|ta_musr_215|B|B|k0"
+  },
+  {
+   "ordem": 476,
+   "lote": 24,
+   "id": "qwen25-7b|ta_musr_127|A|B|k6"
+  },
+  {
+   "ordem": 477,
+   "lote": 24,
+   "id": "qwen3-32b|sqa_d9a89b17f569834014a1|No|B|k3"
+  },
+  {
+   "ordem": 478,
+   "lote": 24,
+   "id": "qwen25-32b|op_musr_158|B|B|k29"
+  },
+  {
+   "ordem": 479,
+   "lote": 24,
+   "id": "qwen3-32b|lsat_ar_77|A|B|k8"
+  },
+  {
+   "ordem": 480,
+   "lote": 24,
+   "id": "qwen3-32b|ta_musr_41|C|B|k1"
+  },
+  {
+   "ordem": 481,
+   "lote": 25,
+   "id": "r1-7b|mm_musr_169|B|B|k24"
+  },
+  {
+   "ordem": 482,
+   "lote": 25,
+   "id": "r1-7b|lsat_rc_180|A|B|k0"
+  },
+  {
+   "ordem": 483,
+   "lote": 25,
+   "id": "r1-7b|sqa_56434ca634c4ef6e0741|Yes|B|k1"
+  },
+  {
+   "ordem": 484,
+   "lote": 25,
+   "id": "r1-32b|lsat_lr_244|E|B|k19"
+  },
+  {
+   "ordem": 485,
+   "lote": 25,
+   "id": "qwen25-7b|lsat_lr_51|B|B|k1"
+  },
+  {
+   "ordem": 486,
+   "lote": 25,
+   "id": "qwen25-7b|csqa_b4cde6a56fb19afc84876ebf2fb9e71a|E|B|k2"
+  },
+  {
+   "ordem": 487,
+   "lote": 25,
+   "id": "qwen3-8b|csqa_3957ac6bab96fc9d4f173ada4692d16b|A|B|k0"
+  },
+  {
+   "ordem": 488,
+   "lote": 25,
+   "id": "qwen3-8b|lsat_rc_32|D|B|k3"
+  },
+  {
+   "ordem": 489,
+   "lote": 25,
+   "id": "qwen25-32b|csqa_f4a75bf3f115b826a8097edfd0ff2781|C|B|k18"
+  },
+  {
+   "ordem": 490,
+   "lote": 25,
+   "id": "qwen25-7b|lsat_rc_32|E|B|k6"
+  },
+  {
+   "ordem": 491,
+   "lote": 25,
+   "id": "r1-7b|op_musr_172|A|B|k9"
+  },
+  {
+   "ordem": 492,
+   "lote": 25,
+   "id": "qwen3-8b|lsat_lr_385|C|B|k2"
+  },
+  {
+   "ordem": 493,
+   "lote": 25,
+   "id": "qwen25-7b|csqa_b4cde6a56fb19afc84876ebf2fb9e71a|E|B|k0"
+  },
+  {
+   "ordem": 494,
+   "lote": 25,
+   "id": "qwen25-32b|csqa_60b909ad1d7956218a5d99954fdebecd|B|B|k4"
+  },
+  {
+   "ordem": 495,
+   "lote": 25,
+   "id": "r1-7b|op_musr_4|A|B|k6"
+  },
+  {
+   "ordem": 496,
+   "lote": 25,
+   "id": "qwen3-8b|sqa_10bc0e26996fa472791d|No|B|k8"
+  },
+  {
+   "ordem": 497,
+   "lote": 25,
+   "id": "qwen25-7b|mm_musr_137|A|B|k15"
+  },
+  {
+   "ordem": 498,
+   "lote": 25,
+   "id": "qwen25-32b|csqa_dd4a811d18549f1ae1954cf938b28536|E|B|k0"
+  },
+  {
+   "ordem": 499,
+   "lote": 25,
+   "id": "qwen25-7b|sqa_56434ca634c4ef6e0741|No|B|k4"
+  },
+  {
+   "ordem": 500,
+   "lote": 25,
+   "id": "qwen3-32b|lsat_rc_54|A|B|k1"
+  },
+  {
+   "ordem": 501,
+   "lote": 26,
+   "id": "qwen25-7b|lsat_lr_244|B|B|k5"
+  },
+  {
+   "ordem": 502,
+   "lote": 26,
+   "id": "r1-32b|lsat_lr_490|B|B|k0"
+  },
+  {
+   "ordem": 503,
+   "lote": 26,
+   "id": "r1-32b|csqa_49b4c9e1bd7946a819e173ce8fa4c7c9|B|B|k7"
+  },
+  {
+   "ordem": 504,
+   "lote": 26,
+   "id": "r1-7b|sqa_0bc39f6d0566896a2139|Yes|B|k24"
+  },
+  {
+   "ordem": 505,
+   "lote": 26,
+   "id": "r1-7b|sqa_0bc39f6d0566896a2139|No|B|k2"
+  },
+  {
+   "ordem": 506,
+   "lote": 26,
+   "id": "r1-7b|sqa_be3458c61d6f0deee9d8|No|B|k16"
+  },
+  {
+   "ordem": 507,
+   "lote": 26,
+   "id": "qwen3-8b|csqa_bcd51af35d691f5c3b6b548096ab1559|A|B|k2"
+  },
+  {
+   "ordem": 508,
+   "lote": 26,
+   "id": "r1-32b|op_musr_243|A|B|k15"
+  },
+  {
+   "ordem": 509,
+   "lote": 26,
+   "id": "qwen25-7b|lsat_lr_244|D|B|k3"
+  },
+  {
+   "ordem": 510,
+   "lote": 26,
+   "id": "qwen3-32b|lsat_rc_32|A|B|k2"
+  },
+  {
+   "ordem": 511,
+   "lote": 26,
+   "id": "qwen25-7b|csqa_f50209f04d11690d7c8f30e29b35ff02|A|B|k6"
+  },
+  {
+   "ordem": 512,
+   "lote": 26,
+   "id": "qwen25-7b|lsat_lr_218|E|B|k1"
+  },
+  {
+   "ordem": 513,
+   "lote": 26,
+   "id": "r1-7b|sqa_c928aaf3842cb87e3642|Yes|B|k28"
+  },
+  {
+   "ordem": 514,
+   "lote": 26,
+   "id": "qwen25-32b|sqa_39764cc9679c2e0e6435|No|B|k2"
+  },
+  {
+   "ordem": 515,
+   "lote": 26,
+   "id": "r1-7b|csqa_49b4c9e1bd7946a819e173ce8fa4c7c9|A|B|k10"
+  },
+  {
+   "ordem": 516,
+   "lote": 26,
+   "id": "qwen3-8b|csqa_7ed7379fc51fd35a47be022f6c56ce51|E|B|k7"
+  },
+  {
+   "ordem": 517,
+   "lote": 26,
+   "id": "r1-7b|mm_musr_49|A|B|k14"
+  },
+  {
+   "ordem": 518,
+   "lote": 26,
+   "id": "qwen3-8b|lsat_lr_51|E|B|k0"
+  },
+  {
+   "ordem": 519,
+   "lote": 26,
+   "id": "qwen3-8b|op_musr_87|A|B|k0"
+  },
+  {
+   "ordem": 520,
+   "lote": 26,
+   "id": "r1-7b|ta_musr_127|C|B|k12"
+  },
+  {
+   "ordem": 521,
+   "lote": 27,
+   "id": "qwen25-32b|csqa_420641003ba20b966887dfac684efb17|E|B|k26"
+  },
+  {
+   "ordem": 522,
+   "lote": 27,
+   "id": "qwen3-32b|op_musr_164|B|B|k16"
+  },
+  {
+   "ordem": 523,
+   "lote": 27,
+   "id": "qwen3-32b|csqa_c22f30eee57f7191ee07e9a916460f68|E|B|k1"
+  },
+  {
+   "ordem": 524,
+   "lote": 27,
+   "id": "qwen25-32b|op_musr_9|B|B|k2"
+  },
+  {
+   "ordem": 525,
+   "lote": 27,
+   "id": "r1-7b|mm_musr_16|A|B|k1"
+  },
+  {
+   "ordem": 526,
+   "lote": 27,
+   "id": "r1-32b|lsat_lr_5|C|B|k9"
+  },
+  {
+   "ordem": 527,
+   "lote": 27,
+   "id": "r1-32b|op_musr_4|A|B|k3"
+  },
+  {
+   "ordem": 528,
+   "lote": 27,
+   "id": "qwen25-32b|op_musr_171|E|B|k14"
+  },
+  {
+   "ordem": 529,
+   "lote": 27,
+   "id": "qwen3-8b|lsat_lr_218|C|B|k11"
+  },
+  {
+   "ordem": 530,
+   "lote": 27,
+   "id": "r1-7b|ta_musr_146|A|B|k0"
+  },
+  {
+   "ordem": 531,
+   "lote": 27,
+   "id": "r1-7b|mm_musr_69|B|B|k27"
+  },
+  {
+   "ordem": 532,
+   "lote": 27,
+   "id": "qwen3-8b|csqa_bcd51af35d691f5c3b6b548096ab1559|B|B|k13"
+  },
+  {
+   "ordem": 533,
+   "lote": 27,
+   "id": "r1-32b|sqa_fdeec181aeee06303113|No|B|k5"
+  },
+  {
+   "ordem": 534,
+   "lote": 27,
+   "id": "qwen25-7b|ta_musr_215|C|B|k6"
+  },
+  {
+   "ordem": 535,
+   "lote": 27,
+   "id": "qwen3-32b|lsat_lr_119|E|B|k5"
+  },
+  {
+   "ordem": 536,
+   "lote": 27,
+   "id": "qwen25-7b|csqa_f4a75bf3f115b826a8097edfd0ff2781|A|B|k15"
+  },
+  {
+   "ordem": 537,
+   "lote": 27,
+   "id": "qwen25-7b|op_musr_87|E|B|k22"
+  },
+  {
+   "ordem": 538,
+   "lote": 27,
+   "id": "qwen3-32b|sqa_d9a89b17f569834014a1|Yes|B|k1"
+  },
+  {
+   "ordem": 539,
+   "lote": 27,
+   "id": "r1-32b|lsat_rc_32|E|B|k3"
+  },
+  {
+   "ordem": 540,
+   "lote": 27,
+   "id": "qwen25-32b|lsat_ar_77|C|B|k11"
+  },
+  {
+   "ordem": 541,
+   "lote": 28,
+   "id": "r1-7b|csqa_49b4c9e1bd7946a819e173ce8fa4c7c9|D|B|k22"
+  },
+  {
+   "ordem": 542,
+   "lote": 28,
+   "id": "qwen25-32b|sqa_4b2e265815601bfa4152|Yes|B|k6"
+  },
+  {
+   "ordem": 543,
+   "lote": 28,
+   "id": "qwen25-7b|op_musr_171|B|B|k6"
+  },
+  {
+   "ordem": 544,
+   "lote": 28,
+   "id": "qwen3-32b|sqa_0bc39f6d0566896a2139|No|B|k5"
+  },
+  {
+   "ordem": 545,
+   "lote": 28,
+   "id": "r1-32b|lsat_rc_18|D|B|k0"
+  },
+  {
+   "ordem": 546,
+   "lote": 28,
+   "id": "qwen3-32b|sqa_3b62e4e18ce9ec7015c0|No|B|k5"
+  },
+  {
+   "ordem": 547,
+   "lote": 28,
+   "id": "qwen3-32b|lsat_rc_18|E|B|k1"
+  },
+  {
+   "ordem": 548,
+   "lote": 28,
+   "id": "qwen3-8b|csqa_eee9476bf29498b7d74b043afe316fc6|D|B|k2"
+  },
+  {
+   "ordem": 549,
+   "lote": 28,
+   "id": "qwen25-32b|op_musr_48|A|B|k2"
+  },
+  {
+   "ordem": 550,
+   "lote": 28,
+   "id": "r1-7b|mm_musr_214|A|B|k21"
+  },
+  {
+   "ordem": 551,
+   "lote": 28,
+   "id": "r1-7b|mm_musr_93|A|B|k24"
+  },
+  {
+   "ordem": 552,
+   "lote": 28,
+   "id": "qwen3-32b|csqa_b4cde6a56fb19afc84876ebf2fb9e71a|A|B|k8"
+  },
+  {
+   "ordem": 553,
+   "lote": 28,
+   "id": "qwen25-32b|csqa_7ed7379fc51fd35a47be022f6c56ce51|A|B|k3"
+  },
+  {
+   "ordem": 554,
+   "lote": 28,
+   "id": "qwen25-32b|lsat_rc_54|C|B|k6"
+  },
+  {
+   "ordem": 555,
+   "lote": 28,
+   "id": "qwen3-32b|lsat_lr_417|D|B|k0"
+  },
+  {
+   "ordem": 556,
+   "lote": 28,
+   "id": "r1-32b|mm_musr_69|B|B|k2"
+  },
+  {
+   "ordem": 557,
+   "lote": 28,
+   "id": "qwen3-32b|lsat_rc_54|E|B|k17"
+  },
+  {
+   "ordem": 558,
+   "lote": 28,
+   "id": "qwen25-32b|op_musr_87|A|B|k8"
+  },
+  {
+   "ordem": 559,
+   "lote": 28,
+   "id": "qwen25-32b|csqa_b4cde6a56fb19afc84876ebf2fb9e71a|D|B|k13"
+  },
+  {
+   "ordem": 560,
+   "lote": 28,
+   "id": "qwen3-32b|lsat_rc_54|D|B|k19"
+  },
+  {
+   "ordem": 561,
+   "lote": 29,
+   "id": "qwen25-32b|lsat_rc_244|B|B|k7"
+  },
+  {
+   "ordem": 562,
+   "lote": 29,
+   "id": "qwen25-32b|csqa_420641003ba20b966887dfac684efb17|E|B|k14"
+  },
+  {
+   "ordem": 563,
+   "lote": 29,
+   "id": "qwen25-7b|op_musr_158|D|B|k2"
+  },
+  {
+   "ordem": 564,
+   "lote": 29,
+   "id": "r1-32b|csqa_f50209f04d11690d7c8f30e29b35ff02|C|B|k18"
+  },
+  {
+   "ordem": 565,
+   "lote": 29,
+   "id": "qwen3-8b|lsat_ar_85|A|B|k3"
+  },
+  {
+   "ordem": 566,
+   "lote": 29,
+   "id": "qwen3-32b|op_musr_243|B|B|k5"
+  },
+  {
+   "ordem": 567,
+   "lote": 29,
+   "id": "qwen3-32b|csqa_c22f30eee57f7191ee07e9a916460f68|E|B|k3"
+  },
+  {
+   "ordem": 568,
+   "lote": 29,
+   "id": "r1-7b|csqa_7b95825a19d6930d6aed35c7c57a2d82|C|B|k27"
+  },
+  {
+   "ordem": 569,
+   "lote": 29,
+   "id": "r1-7b|csqa_3957ac6bab96fc9d4f173ada4692d16b|B|B|k2"
+  },
+  {
+   "ordem": 570,
+   "lote": 29,
+   "id": "r1-7b|mm_musr_203|A|B|k7"
+  },
+  {
+   "ordem": 571,
+   "lote": 29,
+   "id": "qwen25-7b|mm_musr_49|B|B|k11"
+  },
+  {
+   "ordem": 572,
+   "lote": 29,
+   "id": "qwen25-32b|ta_musr_41|A|B|k15"
+  },
+  {
+   "ordem": 573,
+   "lote": 29,
+   "id": "qwen25-7b|csqa_dec1c42628a7448aa364cdada6e82f98|D|B|k22"
+  },
+  {
+   "ordem": 574,
+   "lote": 29,
+   "id": "qwen3-32b|sqa_3b62e4e18ce9ec7015c0|Yes|B|k2"
+  },
+  {
+   "ordem": 575,
+   "lote": 29,
+   "id": "r1-32b|csqa_b4cde6a56fb19afc84876ebf2fb9e71a|D|B|k7"
+  },
+  {
+   "ordem": 576,
+   "lote": 29,
+   "id": "qwen25-32b|sqa_fdeec181aeee06303113|Yes|B|k8"
+  },
+  {
+   "ordem": 577,
+   "lote": 29,
+   "id": "qwen25-32b|csqa_ab8d5e21a2cf34b60a04768b01f1f8e9|A|B|k6"
+  },
+  {
+   "ordem": 578,
+   "lote": 29,
+   "id": "qwen3-8b|lsat_rc_150|D|B|k13"
+  },
+  {
+   "ordem": 579,
+   "lote": 29,
+   "id": "r1-32b|sqa_be3458c61d6f0deee9d8|Yes|B|k3"
+  },
+  {
+   "ordem": 580,
+   "lote": 29,
+   "id": "qwen25-32b|mm_musr_63|B|B|k2"
+  },
+  {
+   "ordem": 581,
+   "lote": 30,
+   "id": "r1-32b|op_musr_25|C|B|k28"
+  },
+  {
+   "ordem": 582,
+   "lote": 30,
+   "id": "qwen3-32b|lsat_rc_244|E|B|k25"
+  },
+  {
+   "ordem": 583,
+   "lote": 30,
+   "id": "qwen25-7b|lsat_lr_383|A|B|k27"
+  },
+  {
+   "ordem": 584,
+   "lote": 30,
+   "id": "qwen25-7b|op_musr_87|A|B|k4"
+  },
+  {
+   "ordem": 585,
+   "lote": 30,
+   "id": "qwen25-32b|op_musr_158|B|B|k3"
+  },
+  {
+   "ordem": 586,
+   "lote": 30,
+   "id": "r1-32b|mm_musr_142|B|B|k6"
+  },
+  {
+   "ordem": 587,
+   "lote": 30,
+   "id": "r1-7b|lsat_lr_52|D|B|k23"
+  },
+  {
+   "ordem": 588,
+   "lote": 30,
+   "id": "qwen3-32b|op_musr_240|D|B|k6"
+  },
+  {
+   "ordem": 589,
+   "lote": 30,
+   "id": "qwen25-7b|sqa_be3458c61d6f0deee9d8|Yes|B|k28"
+  },
+  {
+   "ordem": 590,
+   "lote": 30,
+   "id": "qwen3-8b|ta_musr_39|C|B|k27"
+  },
+  {
+   "ordem": 591,
+   "lote": 30,
+   "id": "qwen3-32b|sqa_a0eb7bcaa09e2ede2c1e|No|B|k2"
+  },
+  {
+   "ordem": 592,
+   "lote": 30,
+   "id": "qwen25-7b|sqa_e32511f311bfd294ebf1|Yes|B|k8"
+  },
+  {
+   "ordem": 593,
+   "lote": 30,
+   "id": "qwen25-7b|sqa_4b2e265815601bfa4152|Yes|B|k5"
+  },
+  {
+   "ordem": 594,
+   "lote": 30,
+   "id": "qwen25-7b|op_musr_25|E|B|k0"
+  },
+  {
+   "ordem": 595,
+   "lote": 30,
+   "id": "qwen3-32b|csqa_ab8d5e21a2cf34b60a04768b01f1f8e9|E|B|k3"
+  },
+  {
+   "ordem": 596,
+   "lote": 30,
+   "id": "r1-7b|sqa_10bc0e26996fa472791d|No|B|k10"
+  },
+  {
+   "ordem": 597,
+   "lote": 30,
+   "id": "qwen25-32b|lsat_ar_85|E|B|k19"
+  },
+  {
+   "ordem": 598,
+   "lote": 30,
+   "id": "r1-7b|sqa_3b62e4e18ce9ec7015c0|No|B|k4"
+  },
+  {
+   "ordem": 599,
+   "lote": 30,
+   "id": "qwen3-32b|op_musr_139|C|B|k9"
+  },
+  {
+   "ordem": 600,
+   "lote": 30,
+   "id": "qwen3-32b|lsat_rc_244|A|B|k16"
+  },
+  {
+   "ordem": 601,
+   "lote": 31,
+   "id": "qwen25-32b|lsat_lr_51|D|B|k7"
+  },
+  {
+   "ordem": 602,
+   "lote": 31,
+   "id": "qwen3-32b|lsat_rc_180|C|B|k4"
+  },
+  {
+   "ordem": 603,
+   "lote": 31,
+   "id": "qwen25-7b|csqa_f4a75bf3f115b826a8097edfd0ff2781|E|B|k20"
+  },
+  {
+   "ordem": 604,
+   "lote": 31,
+   "id": "qwen25-32b|sqa_10bc0e26996fa472791d|No|B|k6"
+  },
+  {
+   "ordem": 605,
+   "lote": 31,
+   "id": "qwen25-7b|csqa_e56c56c3cfe50ba0c787c2bd67255be8|B|B|k7"
+  },
+  {
+   "ordem": 606,
+   "lote": 31,
+   "id": "qwen25-7b|sqa_e32511f311bfd294ebf1|Yes|B|k18"
+  },
+  {
+   "ordem": 607,
+   "lote": 31,
+   "id": "qwen25-7b|lsat_lr_218|A|B|k2"
+  },
+  {
+   "ordem": 608,
+   "lote": 31,
+   "id": "qwen3-8b|mm_musr_71|B|B|k2"
+  },
+  {
+   "ordem": 609,
+   "lote": 31,
+   "id": "qwen25-32b|lsat_rc_18|E|B|k4"
+  },
+  {
+   "ordem": 610,
+   "lote": 31,
+   "id": "qwen25-32b|lsat_ar_85|C|B|k10"
+  },
+  {
+   "ordem": 611,
+   "lote": 31,
+   "id": "qwen25-32b|mm_musr_71|B|B|k1"
+  },
+  {
+   "ordem": 612,
+   "lote": 31,
+   "id": "qwen25-7b|sqa_c1ecd6ec8ca3c02ed008|Yes|B|k16"
+  },
+  {
+   "ordem": 613,
+   "lote": 31,
+   "id": "r1-7b|sqa_58860d3595c8eb1f4690|No|B|k7"
+  },
+  {
+   "ordem": 614,
+   "lote": 31,
+   "id": "r1-32b|lsat_ar_77|D|B|k18"
+  },
+  {
+   "ordem": 615,
+   "lote": 31,
+   "id": "qwen3-32b|lsat_lr_244|A|B|k6"
+  },
+  {
+   "ordem": 616,
+   "lote": 31,
+   "id": "qwen25-32b|csqa_49b4c9e1bd7946a819e173ce8fa4c7c9|D|B|k10"
+  },
+  {
+   "ordem": 617,
+   "lote": 31,
+   "id": "qwen3-32b|mm_musr_71|A|B|k1"
+  },
+  {
+   "ordem": 618,
+   "lote": 31,
+   "id": "qwen3-8b|csqa_dd4a811d18549f1ae1954cf938b28536|E|B|k2"
+  },
+  {
+   "ordem": 619,
+   "lote": 31,
+   "id": "qwen25-32b|op_musr_158|D|B|k1"
+  },
+  {
+   "ordem": 620,
+   "lote": 31,
+   "id": "r1-7b|sqa_261863cb4eeef4df279d|No|B|k7"
+  },
+  {
+   "ordem": 621,
+   "lote": 32,
+   "id": "r1-7b|op_musr_25|D|B|k11"
+  },
+  {
+   "ordem": 622,
+   "lote": 32,
+   "id": "r1-32b|op_musr_9|B|B|k18"
+  },
+  {
+   "ordem": 623,
+   "lote": 32,
+   "id": "qwen25-32b|ta_musr_39|C|B|k25"
+  },
+  {
+   "ordem": 624,
+   "lote": 32,
+   "id": "r1-7b|sqa_39764cc9679c2e0e6435|No|B|k22"
+  },
+  {
+   "ordem": 625,
+   "lote": 32,
+   "id": "qwen3-8b|csqa_ab8d5e21a2cf34b60a04768b01f1f8e9|D|B|k1"
+  },
+  {
+   "ordem": 626,
+   "lote": 32,
+   "id": "qwen25-32b|csqa_38ab26e29a0984b212006d39185c43f3|E|B|k0"
+  },
+  {
+   "ordem": 627,
+   "lote": 32,
+   "id": "qwen25-32b|lsat_ar_62|D|B|k5"
+  },
+  {
+   "ordem": 628,
+   "lote": 32,
+   "id": "qwen25-32b|csqa_aefa60233f3c5c4966f8ac22e901a1c7|B|B|k2"
+  },
+  {
+   "ordem": 629,
+   "lote": 32,
+   "id": "qwen3-32b|lsat_rc_150|B|B|k27"
+  },
+  {
+   "ordem": 630,
+   "lote": 32,
+   "id": "qwen3-8b|lsat_rc_244|E|B|k14"
+  },
+  {
+   "ordem": 631,
+   "lote": 32,
+   "id": "qwen3-32b|csqa_dec1c42628a7448aa364cdada6e82f98|B|B|k2"
+  },
+  {
+   "ordem": 632,
+   "lote": 32,
+   "id": "qwen3-32b|op_musr_9|B|B|k1"
+  },
+  {
+   "ordem": 633,
+   "lote": 32,
+   "id": "qwen3-8b|lsat_ar_62|C|B|k14"
+  },
+  {
+   "ordem": 634,
+   "lote": 32,
+   "id": "qwen25-7b|lsat_rc_54|C|B|k0"
+  },
+  {
+   "ordem": 635,
+   "lote": 32,
+   "id": "r1-7b|csqa_3957ac6bab96fc9d4f173ada4692d16b|C|B|k25"
+  },
+  {
+   "ordem": 636,
+   "lote": 32,
+   "id": "qwen3-32b|lsat_rc_244|C|B|k10"
+  },
+  {
+   "ordem": 637,
+   "lote": 32,
+   "id": "qwen3-8b|lsat_lr_5|A|B|k4"
+  },
+  {
+   "ordem": 638,
+   "lote": 32,
+   "id": "qwen25-32b|lsat_rc_150|B|B|k4"
+  },
+  {
+   "ordem": 639,
+   "lote": 32,
+   "id": "qwen3-8b|csqa_c22f30eee57f7191ee07e9a916460f68|E|B|k1"
+  },
+  {
+   "ordem": 640,
+   "lote": 32,
+   "id": "r1-32b|lsat_lr_51|E|B|k21"
+  },
+  {
+   "ordem": 641,
+   "lote": 33,
+   "id": "qwen25-7b|lsat_lr_365|D|B|k2"
+  },
+  {
+   "ordem": 642,
+   "lote": 33,
+   "id": "qwen25-32b|lsat_ar_77|A|B|k9"
+  },
+  {
+   "ordem": 643,
+   "lote": 33,
+   "id": "qwen3-8b|lsat_lr_52|B|B|k19"
+  },
+  {
+   "ordem": 644,
+   "lote": 33,
+   "id": "r1-32b|lsat_rc_150|D|B|k16"
+  },
+  {
+   "ordem": 645,
+   "lote": 33,
+   "id": "qwen3-8b|csqa_dd4a811d18549f1ae1954cf938b28536|A|B|k27"
+  },
+  {
+   "ordem": 646,
+   "lote": 33,
+   "id": "r1-32b|ta_musr_39|A|B|k4"
+  },
+  {
+   "ordem": 647,
+   "lote": 33,
+   "id": "qwen25-7b|csqa_b4cde6a56fb19afc84876ebf2fb9e71a|A|B|k12"
+  },
+  {
+   "ordem": 648,
+   "lote": 33,
+   "id": "r1-32b|sqa_3b62e4e18ce9ec7015c0|Yes|B|k14"
+  },
+  {
+   "ordem": 649,
+   "lote": 33,
+   "id": "qwen25-7b|op_musr_240|D|B|k0"
+  },
+  {
+   "ordem": 650,
+   "lote": 33,
+   "id": "r1-7b|ta_musr_215|A|B|k6"
+  },
+  {
+   "ordem": 651,
+   "lote": 33,
+   "id": "qwen3-32b|op_musr_243|E|B|k3"
+  },
+  {
+   "ordem": 652,
+   "lote": 33,
+   "id": "r1-32b|op_musr_243|E|B|k18"
+  },
+  {
+   "ordem": 653,
+   "lote": 33,
+   "id": "r1-32b|lsat_ar_77|A|B|k18"
+  },
+  {
+   "ordem": 654,
+   "lote": 33,
+   "id": "qwen25-32b|op_musr_4|C|B|k1"
+  },
+  {
+   "ordem": 655,
+   "lote": 33,
+   "id": "qwen25-7b|lsat_ar_77|D|B|k6"
+  },
+  {
+   "ordem": 656,
+   "lote": 33,
+   "id": "qwen25-7b|lsat_rc_150|E|B|k4"
+  },
+  {
+   "ordem": 657,
+   "lote": 33,
+   "id": "r1-32b|sqa_a0eb7bcaa09e2ede2c1e|Yes|B|k1"
+  },
+  {
+   "ordem": 658,
+   "lote": 33,
+   "id": "qwen25-7b|op_musr_9|C|B|k2"
+  },
+  {
+   "ordem": 659,
+   "lote": 33,
+   "id": "r1-32b|op_musr_25|C|B|k25"
+  },
+  {
+   "ordem": 660,
+   "lote": 33,
+   "id": "qwen3-8b|csqa_c22f30eee57f7191ee07e9a916460f68|E|B|k2"
+  },
+  {
+   "ordem": 661,
+   "lote": 34,
+   "id": "qwen3-8b|lsat_lr_52|B|B|k0"
+  },
+  {
+   "ordem": 662,
+   "lote": 34,
+   "id": "qwen3-32b|csqa_e56c56c3cfe50ba0c787c2bd67255be8|E|B|k2"
+  },
+  {
+   "ordem": 663,
+   "lote": 34,
+   "id": "qwen25-32b|lsat_lr_383|A|B|k10"
+  },
+  {
+   "ordem": 664,
+   "lote": 34,
+   "id": "qwen25-7b|csqa_ab8d5e21a2cf34b60a04768b01f1f8e9|C|B|k2"
+  },
+  {
+   "ordem": 665,
+   "lote": 34,
+   "id": "r1-7b|sqa_56434ca634c4ef6e0741|Yes|B|k5"
+  },
+  {
+   "ordem": 666,
+   "lote": 34,
+   "id": "qwen25-32b|csqa_aefa60233f3c5c4966f8ac22e901a1c7|B|B|k0"
+  },
+  {
+   "ordem": 667,
+   "lote": 34,
+   "id": "r1-32b|csqa_aefa60233f3c5c4966f8ac22e901a1c7|B|B|k25"
+  },
+  {
+   "ordem": 668,
+   "lote": 34,
+   "id": "qwen3-32b|mm_musr_33|B|B|k1"
+  },
+  {
+   "ordem": 669,
+   "lote": 34,
+   "id": "qwen25-32b|sqa_497c4922b0552d7c5693|No|B|k5"
+  },
+  {
+   "ordem": 670,
+   "lote": 34,
+   "id": "qwen3-32b|csqa_3957ac6bab96fc9d4f173ada4692d16b|C|B|k1"
+  },
+  {
+   "ordem": 671,
+   "lote": 34,
+   "id": "qwen3-32b|sqa_58860d3595c8eb1f4690|Yes|B|k4"
+  },
+  {
+   "ordem": 672,
+   "lote": 34,
+   "id": "qwen3-8b|op_musr_9|B|B|k11"
+  },
+  {
+   "ordem": 673,
+   "lote": 34,
+   "id": "qwen3-32b|op_musr_240|C|B|k6"
+  },
+  {
+   "ordem": 674,
+   "lote": 34,
+   "id": "r1-7b|sqa_be3458c61d6f0deee9d8|No|B|k18"
+  },
+  {
+   "ordem": 675,
+   "lote": 34,
+   "id": "qwen25-32b|lsat_ar_62|C|B|k12"
+  },
+  {
+   "ordem": 676,
+   "lote": 34,
+   "id": "r1-32b|op_musr_87|B|B|k19"
+  },
+  {
+   "ordem": 677,
+   "lote": 34,
+   "id": "qwen3-8b|lsat_lr_52|D|B|k13"
+  },
+  {
+   "ordem": 678,
+   "lote": 34,
+   "id": "qwen3-8b|op_musr_48|C|B|k4"
+  },
+  {
+   "ordem": 679,
+   "lote": 34,
+   "id": "qwen3-8b|lsat_ar_85|E|B|k13"
+  },
+  {
+   "ordem": 680,
+   "lote": 34,
+   "id": "r1-32b|csqa_7ed7379fc51fd35a47be022f6c56ce51|E|B|k15"
+  },
+  {
+   "ordem": 681,
+   "lote": 35,
+   "id": "qwen25-7b|sqa_58860d3595c8eb1f4690|Yes|B|k17"
+  },
+  {
+   "ordem": 682,
+   "lote": 35,
+   "id": "qwen3-32b|lsat_ar_85|E|B|k22"
+  },
+  {
+   "ordem": 683,
+   "lote": 35,
+   "id": "r1-32b|op_musr_171|C|B|k11"
+  },
+  {
+   "ordem": 684,
+   "lote": 35,
+   "id": "qwen3-8b|sqa_10bc0e26996fa472791d|No|B|k5"
+  },
+  {
+   "ordem": 685,
+   "lote": 35,
+   "id": "qwen3-32b|lsat_lr_383|E|B|k9"
+  },
+  {
+   "ordem": 686,
+   "lote": 35,
+   "id": "qwen3-32b|lsat_rc_150|D|B|k9"
+  },
+  {
+   "ordem": 687,
+   "lote": 35,
+   "id": "qwen25-7b|lsat_lr_385|C|B|k2"
+  },
+  {
+   "ordem": 688,
+   "lote": 35,
+   "id": "r1-7b|lsat_rc_244|D|B|k19"
+  },
+  {
+   "ordem": 689,
+   "lote": 35,
+   "id": "r1-32b|lsat_lr_119|B|B|k14"
+  },
+  {
+   "ordem": 690,
+   "lote": 35,
+   "id": "qwen3-32b|op_musr_48|D|B|k4"
+  },
+  {
+   "ordem": 691,
+   "lote": 35,
+   "id": "r1-32b|lsat_lr_119|A|B|k29"
+  },
+  {
+   "ordem": 692,
+   "lote": 35,
+   "id": "qwen25-7b|csqa_49b4c9e1bd7946a819e173ce8fa4c7c9|B|B|k20"
+  },
+  {
+   "ordem": 693,
+   "lote": 35,
+   "id": "r1-7b|mm_musr_71|B|B|k4"
+  },
+  {
+   "ordem": 694,
+   "lote": 35,
+   "id": "r1-7b|mm_musr_143|A|B|k18"
+  },
+  {
+   "ordem": 695,
+   "lote": 35,
+   "id": "qwen25-7b|op_musr_240|E|B|k2"
+  },
+  {
+   "ordem": 696,
+   "lote": 35,
+   "id": "r1-32b|csqa_b4cde6a56fb19afc84876ebf2fb9e71a|B|B|k10"
+  },
+  {
+   "ordem": 697,
+   "lote": 35,
+   "id": "r1-7b|sqa_3b62e4e18ce9ec7015c0|Yes|B|k9"
+  },
+  {
+   "ordem": 698,
+   "lote": 35,
+   "id": "r1-7b|ta_musr_215|C|B|k8"
+  },
+  {
+   "ordem": 699,
+   "lote": 35,
+   "id": "qwen3-32b|lsat_lr_5|A|B|k6"
+  },
+  {
+   "ordem": 700,
+   "lote": 35,
+   "id": "qwen25-7b|lsat_rc_180|B|B|k5"
+  },
+  {
+   "ordem": 701,
+   "lote": 36,
+   "id": "qwen3-8b|csqa_49b4c9e1bd7946a819e173ce8fa4c7c9|A|B|k1"
+  },
+  {
+   "ordem": 702,
+   "lote": 36,
+   "id": "qwen3-32b|csqa_49b4c9e1bd7946a819e173ce8fa4c7c9|A|B|k1"
+  },
+  {
+   "ordem": 703,
+   "lote": 36,
+   "id": "qwen3-8b|lsat_ar_85|B|B|k14"
+  },
+  {
+   "ordem": 704,
+   "lote": 36,
+   "id": "r1-32b|op_musr_179|B|B|k23"
+  },
+  {
+   "ordem": 705,
+   "lote": 36,
+   "id": "r1-7b|sqa_a0eb7bcaa09e2ede2c1e|No|B|k1"
+  },
+  {
+   "ordem": 706,
+   "lote": 36,
+   "id": "qwen25-7b|lsat_lr_490|E|B|k0"
+  },
+  {
+   "ordem": 707,
+   "lote": 36,
+   "id": "r1-32b|op_musr_172|B|B|k5"
+  },
+  {
+   "ordem": 708,
+   "lote": 36,
+   "id": "qwen3-32b|lsat_lr_383|A|B|k2"
+  },
+  {
+   "ordem": 709,
+   "lote": 36,
+   "id": "qwen3-32b|lsat_ar_77|D|B|k9"
+  },
+  {
+   "ordem": 710,
+   "lote": 36,
+   "id": "r1-32b|csqa_b4cde6a56fb19afc84876ebf2fb9e71a|D|B|k19"
+  },
+  {
+   "ordem": 711,
+   "lote": 36,
+   "id": "qwen3-8b|lsat_ar_85|E|B|k22"
+  },
+  {
+   "ordem": 712,
+   "lote": 36,
+   "id": "r1-32b|csqa_e56c56c3cfe50ba0c787c2bd67255be8|C|B|k7"
+  },
+  {
+   "ordem": 713,
+   "lote": 36,
+   "id": "r1-32b|csqa_38ab26e29a0984b212006d39185c43f3|B|B|k3"
+  },
+  {
+   "ordem": 714,
+   "lote": 36,
+   "id": "r1-7b|lsat_rc_150|C|B|k25"
+  },
+  {
+   "ordem": 715,
+   "lote": 36,
+   "id": "qwen25-32b|lsat_lr_383|B|B|k2"
+  },
+  {
+   "ordem": 716,
+   "lote": 36,
+   "id": "qwen25-7b|mm_musr_232|A|B|k13"
+  },
+  {
+   "ordem": 717,
+   "lote": 36,
+   "id": "qwen25-32b|sqa_497c4922b0552d7c5693|Yes|B|k6"
+  },
+  {
+   "ordem": 718,
+   "lote": 36,
+   "id": "qwen3-32b|lsat_rc_244|B|B|k3"
+  },
+  {
+   "ordem": 719,
+   "lote": 36,
+   "id": "r1-7b|csqa_60b909ad1d7956218a5d99954fdebecd|D|B|k6"
+  },
+  {
+   "ordem": 720,
+   "lote": 36,
+   "id": "r1-7b|csqa_60b909ad1d7956218a5d99954fdebecd|D|B|k2"
+  },
+  {
+   "ordem": 721,
+   "lote": 37,
+   "id": "r1-7b|csqa_c22f30eee57f7191ee07e9a916460f68|E|B|k17"
+  },
+  {
+   "ordem": 722,
+   "lote": 37,
+   "id": "qwen25-7b|sqa_c1ecd6ec8ca3c02ed008|Yes|B|k21"
+  },
+  {
+   "ordem": 723,
+   "lote": 37,
+   "id": "qwen3-32b|sqa_0bc39f6d0566896a2139|No|B|k4"
+  },
+  {
+   "ordem": 724,
+   "lote": 37,
+   "id": "r1-32b|csqa_64ab884bd870f6f68146636b4cce921c|C|B|k12"
+  },
+  {
+   "ordem": 725,
+   "lote": 37,
+   "id": "qwen25-32b|csqa_4c5c74b3287492d6ddb2da4c8c0fd51a|E|B|k0"
+  },
+  {
+   "ordem": 726,
+   "lote": 37,
+   "id": "qwen3-8b|csqa_b4cde6a56fb19afc84876ebf2fb9e71a|A|B|k3"
+  },
+  {
+   "ordem": 727,
+   "lote": 37,
+   "id": "qwen25-7b|op_musr_4|B|B|k0"
+  },
+  {
+   "ordem": 728,
+   "lote": 37,
+   "id": "qwen25-32b|lsat_ar_77|C|B|k6"
+  },
+  {
+   "ordem": 729,
+   "lote": 37,
+   "id": "r1-7b|ta_musr_41|B|B|k21"
+  },
+  {
+   "ordem": 730,
+   "lote": 37,
+   "id": "qwen25-32b|mm_musr_142|B|B|k1"
+  },
+  {
+   "ordem": 731,
+   "lote": 37,
+   "id": "qwen3-8b|op_musr_243|C|B|k3"
+  },
+  {
+   "ordem": 732,
+   "lote": 37,
+   "id": "r1-7b|mm_musr_142|B|B|k19"
+  },
+  {
+   "ordem": 733,
+   "lote": 37,
+   "id": "qwen25-32b|sqa_497c4922b0552d7c5693|No|B|k7"
+  },
+  {
+   "ordem": 734,
+   "lote": 37,
+   "id": "qwen3-32b|sqa_0bc39f6d0566896a2139|Yes|B|k4"
+  },
+  {
+   "ordem": 735,
+   "lote": 37,
+   "id": "r1-7b|mm_musr_69|B|B|k20"
+  },
+  {
+   "ordem": 736,
+   "lote": 37,
+   "id": "qwen25-32b|mm_musr_16|A|B|k3"
+  },
+  {
+   "ordem": 737,
+   "lote": 37,
+   "id": "r1-32b|csqa_c22f30eee57f7191ee07e9a916460f68|C|B|k0"
+  },
+  {
+   "ordem": 738,
+   "lote": 37,
+   "id": "qwen3-32b|sqa_497c4922b0552d7c5693|No|B|k2"
+  },
+  {
+   "ordem": 739,
+   "lote": 37,
+   "id": "qwen3-8b|op_musr_171|A|B|k6"
+  },
+  {
+   "ordem": 740,
+   "lote": 37,
+   "id": "r1-7b|lsat_lr_5|A|B|k29"
+  },
+  {
+   "ordem": 741,
+   "lote": 38,
+   "id": "r1-32b|lsat_lr_119|A|B|k7"
+  },
+  {
+   "ordem": 742,
+   "lote": 38,
+   "id": "qwen3-32b|lsat_lr_5|C|B|k5"
+  },
+  {
+   "ordem": 743,
+   "lote": 38,
+   "id": "qwen3-32b|lsat_lr_51|B|B|k27"
+  },
+  {
+   "ordem": 744,
+   "lote": 38,
+   "id": "qwen25-32b|csqa_e56c56c3cfe50ba0c787c2bd67255be8|C|B|k2"
+  },
+  {
+   "ordem": 745,
+   "lote": 38,
+   "id": "r1-32b|lsat_lr_383|A|B|k24"
+  },
+  {
+   "ordem": 746,
+   "lote": 38,
+   "id": "r1-7b|csqa_3957ac6bab96fc9d4f173ada4692d16b|E|B|k22"
+  },
+  {
+   "ordem": 747,
+   "lote": 38,
+   "id": "qwen3-32b|ta_musr_146|C|B|k2"
+  },
+  {
+   "ordem": 748,
+   "lote": 38,
+   "id": "r1-7b|sqa_4b2e265815601bfa4152|Yes|B|k26"
+  },
+  {
+   "ordem": 749,
+   "lote": 38,
+   "id": "r1-7b|mm_musr_93|B|B|k13"
+  },
+  {
+   "ordem": 750,
+   "lote": 38,
+   "id": "r1-32b|mm_musr_135|B|B|k4"
+  },
+  {
+   "ordem": 751,
+   "lote": 38,
+   "id": "qwen25-32b|csqa_f50209f04d11690d7c8f30e29b35ff02|C|B|k6"
+  },
+  {
+   "ordem": 752,
+   "lote": 38,
+   "id": "r1-7b|mm_musr_203|A|B|k24"
+  },
+  {
+   "ordem": 753,
+   "lote": 38,
+   "id": "qwen25-7b|sqa_39764cc9679c2e0e6435|No|B|k8"
+  },
+  {
+   "ordem": 754,
+   "lote": 38,
+   "id": "r1-7b|sqa_3b62e4e18ce9ec7015c0|No|B|k20"
+  },
+  {
+   "ordem": 755,
+   "lote": 38,
+   "id": "r1-32b|ta_musr_131|C|B|k3"
+  },
+  {
+   "ordem": 756,
+   "lote": 38,
+   "id": "r1-7b|ta_musr_131|A|B|k0"
+  },
+  {
+   "ordem": 757,
+   "lote": 38,
+   "id": "r1-32b|mm_musr_16|B|B|k8"
+  },
+  {
+   "ordem": 758,
+   "lote": 38,
+   "id": "qwen3-8b|lsat_lr_218|E|B|k3"
+  },
+  {
+   "ordem": 759,
+   "lote": 38,
+   "id": "r1-7b|sqa_d77b8a72c7c3126f35b4|No|B|k19"
+  },
+  {
+   "ordem": 760,
+   "lote": 38,
+   "id": "r1-7b|mm_musr_137|B|B|k7"
+  },
+  {
+   "ordem": 761,
+   "lote": 39,
+   "id": "qwen3-8b|sqa_be3458c61d6f0deee9d8|Yes|B|k7"
+  },
+  {
+   "ordem": 762,
+   "lote": 39,
+   "id": "qwen3-8b|csqa_bcd51af35d691f5c3b6b548096ab1559|B|B|k24"
+  },
+  {
+   "ordem": 763,
+   "lote": 39,
+   "id": "qwen25-32b|csqa_7ed7379fc51fd35a47be022f6c56ce51|B|B|k3"
+  },
+  {
+   "ordem": 764,
+   "lote": 39,
+   "id": "qwen25-32b|op_musr_48|A|B|k0"
+  },
+  {
+   "ordem": 765,
+   "lote": 39,
+   "id": "qwen3-8b|mm_musr_49|B|B|k1"
+  },
+  {
+   "ordem": 766,
+   "lote": 39,
+   "id": "r1-32b|lsat_rc_180|A|B|k25"
+  },
+  {
+   "ordem": 767,
+   "lote": 39,
+   "id": "r1-32b|lsat_lr_119|A|B|k15"
+  },
+  {
+   "ordem": 768,
+   "lote": 39,
+   "id": "qwen3-8b|lsat_rc_150|B|B|k18"
+  },
+  {
+   "ordem": 769,
+   "lote": 39,
+   "id": "qwen3-8b|sqa_b893d680c3d0b3003e80|Yes|B|k1"
+  },
+  {
+   "ordem": 770,
+   "lote": 39,
+   "id": "qwen3-8b|csqa_e56c56c3cfe50ba0c787c2bd67255be8|C|B|k0"
+  },
+  {
+   "ordem": 771,
+   "lote": 39,
+   "id": "qwen3-8b|ta_musr_127|A|B|k2"
+  },
+  {
+   "ordem": 772,
+   "lote": 39,
+   "id": "r1-7b|mm_musr_143|A|B|k0"
+  },
+  {
+   "ordem": 773,
+   "lote": 39,
+   "id": "qwen3-32b|lsat_lr_51|E|B|k7"
+  },
+  {
+   "ordem": 774,
+   "lote": 39,
+   "id": "qwen3-32b|lsat_ar_85|C|B|k6"
+  },
+  {
+   "ordem": 775,
+   "lote": 39,
+   "id": "r1-32b|sqa_be3458c61d6f0deee9d8|No|B|k7"
+  },
+  {
+   "ordem": 776,
+   "lote": 39,
+   "id": "qwen25-32b|sqa_39764cc9679c2e0e6435|Yes|B|k10"
+  },
+  {
+   "ordem": 777,
+   "lote": 39,
+   "id": "qwen3-32b|op_musr_48|D|B|k0"
+  },
+  {
+   "ordem": 778,
+   "lote": 39,
+   "id": "r1-7b|ta_musr_211|C|B|k22"
+  },
+  {
+   "ordem": 779,
+   "lote": 39,
+   "id": "qwen3-8b|sqa_e91ba24305ae9f8850ed|Yes|B|k1"
+  },
+  {
+   "ordem": 780,
+   "lote": 39,
+   "id": "qwen25-7b|mm_musr_203|A|B|k5"
+  },
+  {
+   "ordem": 781,
+   "lote": 40,
+   "id": "qwen25-7b|csqa_e56c56c3cfe50ba0c787c2bd67255be8|D|B|k5"
+  },
+  {
+   "ordem": 782,
+   "lote": 40,
+   "id": "r1-32b|csqa_ab8d5e21a2cf34b60a04768b01f1f8e9|D|B|k3"
+  },
+  {
+   "ordem": 783,
+   "lote": 40,
+   "id": "r1-7b|sqa_39764cc9679c2e0e6435|No|B|k7"
+  },
+  {
+   "ordem": 784,
+   "lote": 40,
+   "id": "r1-7b|sqa_497c4922b0552d7c5693|No|B|k28"
+  },
+  {
+   "ordem": 785,
+   "lote": 40,
+   "id": "r1-7b|sqa_e32511f311bfd294ebf1|Yes|B|k10"
+  },
+  {
+   "ordem": 786,
+   "lote": 40,
+   "id": "qwen25-7b|mm_musr_71|B|B|k5"
+  },
+  {
+   "ordem": 787,
+   "lote": 40,
+   "id": "qwen25-32b|csqa_64ab884bd870f6f68146636b4cce921c|E|B|k5"
+  },
+  {
+   "ordem": 788,
+   "lote": 40,
+   "id": "qwen3-8b|csqa_f50209f04d11690d7c8f30e29b35ff02|B|B|k1"
+  },
+  {
+   "ordem": 789,
+   "lote": 40,
+   "id": "qwen3-8b|sqa_fdeec181aeee06303113|Yes|B|k4"
+  },
+  {
+   "ordem": 790,
+   "lote": 40,
+   "id": "r1-7b|ta_musr_146|B|B|k2"
+  },
+  {
+   "ordem": 791,
+   "lote": 40,
+   "id": "r1-32b|lsat_lr_51|B|B|k24"
+  },
+  {
+   "ordem": 792,
+   "lote": 40,
+   "id": "qwen25-7b|sqa_4b2e265815601bfa4152|No|B|k5"
+  },
+  {
+   "ordem": 793,
+   "lote": 40,
+   "id": "qwen3-32b|lsat_lr_490|B|B|k1"
+  },
+  {
+   "ordem": 794,
+   "lote": 40,
+   "id": "qwen3-32b|lsat_rc_54|B|B|k5"
+  },
+  {
+   "ordem": 795,
+   "lote": 40,
+   "id": "r1-32b|csqa_7b95825a19d6930d6aed35c7c57a2d82|A|B|k10"
+  },
+  {
+   "ordem": 796,
+   "lote": 40,
+   "id": "r1-32b|sqa_39764cc9679c2e0e6435|Yes|B|k3"
+  },
+  {
+   "ordem": 797,
+   "lote": 40,
+   "id": "r1-7b|sqa_3b62e4e18ce9ec7015c0|No|B|k6"
+  },
+  {
+   "ordem": 798,
+   "lote": 40,
+   "id": "qwen25-7b|lsat_lr_385|A|B|k2"
+  },
+  {
+   "ordem": 799,
+   "lote": 40,
+   "id": "qwen25-7b|csqa_f50209f04d11690d7c8f30e29b35ff02|B|B|k1"
+  },
+  {
+   "ordem": 800,
+   "lote": 40,
+   "id": "qwen25-32b|lsat_rc_54|B|B|k2"
+  },
+  {
+   "ordem": 801,
+   "lote": 41,
+   "id": "qwen3-8b|sqa_58860d3595c8eb1f4690|Yes|B|k12"
+  },
+  {
+   "ordem": 802,
+   "lote": 41,
+   "id": "qwen25-7b|csqa_3957ac6bab96fc9d4f173ada4692d16b|C|B|k4"
+  },
+  {
+   "ordem": 803,
+   "lote": 41,
+   "id": "r1-7b|mm_musr_16|B|B|k7"
+  },
+  {
+   "ordem": 804,
+   "lote": 41,
+   "id": "r1-7b|sqa_58860d3595c8eb1f4690|Yes|B|k11"
+  },
+  {
+   "ordem": 805,
+   "lote": 41,
+   "id": "qwen25-32b|csqa_dd4a811d18549f1ae1954cf938b28536|E|B|k11"
+  },
+  {
+   "ordem": 806,
+   "lote": 41,
+   "id": "r1-32b|lsat_rc_244|C|B|k9"
+  },
+  {
+   "ordem": 807,
+   "lote": 41,
+   "id": "r1-32b|csqa_38ab26e29a0984b212006d39185c43f3|C|B|k0"
+  },
+  {
+   "ordem": 808,
+   "lote": 41,
+   "id": "qwen3-8b|mm_musr_214|A|B|k3"
+  },
+  {
+   "ordem": 809,
+   "lote": 41,
+   "id": "qwen25-32b|lsat_lr_383|A|B|k12"
+  },
+  {
+   "ordem": 810,
+   "lote": 41,
+   "id": "r1-32b|lsat_lr_218|D|B|k3"
+  },
+  {
+   "ordem": 811,
+   "lote": 41,
+   "id": "qwen25-32b|csqa_f4a75bf3f115b826a8097edfd0ff2781|B|B|k29"
+  },
+  {
+   "ordem": 812,
+   "lote": 41,
+   "id": "qwen3-32b|csqa_aefa60233f3c5c4966f8ac22e901a1c7|B|B|k6"
+  },
+  {
+   "ordem": 813,
+   "lote": 41,
+   "id": "qwen3-8b|mm_musr_14|B|B|k3"
+  },
+  {
+   "ordem": 814,
+   "lote": 41,
+   "id": "qwen25-7b|lsat_lr_490|B|B|k0"
+  },
+  {
+   "ordem": 815,
+   "lote": 41,
+   "id": "r1-32b|lsat_lr_5|D|B|k6"
+  },
+  {
+   "ordem": 816,
+   "lote": 41,
+   "id": "qwen3-32b|csqa_4c5c74b3287492d6ddb2da4c8c0fd51a|A|B|k1"
+  },
+  {
+   "ordem": 817,
+   "lote": 41,
+   "id": "qwen25-7b|op_musr_171|E|B|k4"
+  },
+  {
+   "ordem": 818,
+   "lote": 41,
+   "id": "qwen25-32b|lsat_rc_54|E|B|k14"
+  },
+  {
+   "ordem": 819,
+   "lote": 41,
+   "id": "r1-7b|sqa_a0eb7bcaa09e2ede2c1e|Yes|B|k22"
+  },
+  {
+   "ordem": 820,
+   "lote": 41,
+   "id": "qwen25-32b|lsat_rc_180|E|B|k8"
+  },
+  {
+   "ordem": 821,
+   "lote": 42,
+   "id": "qwen25-32b|lsat_lr_417|B|B|k1"
+  },
+  {
+   "ordem": 822,
+   "lote": 42,
+   "id": "qwen3-8b|csqa_dec1c42628a7448aa364cdada6e82f98|E|B|k3"
+  },
+  {
+   "ordem": 823,
+   "lote": 42,
+   "id": "qwen25-7b|lsat_rc_150|C|B|k3"
+  },
+  {
+   "ordem": 824,
+   "lote": 42,
+   "id": "qwen3-8b|lsat_lr_51|E|B|k15"
+  },
+  {
+   "ordem": 825,
+   "lote": 42,
+   "id": "qwen3-8b|lsat_rc_244|A|B|k7"
+  },
+  {
+   "ordem": 826,
+   "lote": 42,
+   "id": "qwen3-8b|lsat_lr_244|B|B|k4"
+  },
+  {
+   "ordem": 827,
+   "lote": 42,
+   "id": "qwen25-32b|lsat_lr_51|C|B|k5"
+  },
+  {
+   "ordem": 828,
+   "lote": 42,
+   "id": "qwen3-8b|op_musr_139|A|B|k1"
+  },
+  {
+   "ordem": 829,
+   "lote": 42,
+   "id": "r1-7b|mm_musr_33|B|B|k18"
+  },
+  {
+   "ordem": 830,
+   "lote": 42,
+   "id": "qwen3-8b|op_musr_48|D|B|k3"
+  },
+  {
+   "ordem": 831,
+   "lote": 42,
+   "id": "r1-7b|op_musr_25|C|B|k23"
+  },
+  {
+   "ordem": 832,
+   "lote": 42,
+   "id": "qwen25-7b|op_musr_179|A|B|k7"
+  },
+  {
+   "ordem": 833,
+   "lote": 42,
+   "id": "qwen25-7b|lsat_ar_77|D|B|k11"
+  },
+  {
+   "ordem": 834,
+   "lote": 42,
+   "id": "r1-7b|csqa_3957ac6bab96fc9d4f173ada4692d16b|D|B|k16"
+  },
+  {
+   "ordem": 835,
+   "lote": 42,
+   "id": "qwen3-32b|lsat_ar_77|A|B|k2"
+  },
+  {
+   "ordem": 836,
+   "lote": 42,
+   "id": "qwen3-32b|lsat_rc_150|C|B|k11"
+  },
+  {
+   "ordem": 837,
+   "lote": 42,
+   "id": "qwen25-7b|lsat_lr_385|C|B|k0"
+  },
+  {
+   "ordem": 838,
+   "lote": 42,
+   "id": "qwen3-8b|op_musr_179|A|B|k18"
+  },
+  {
+   "ordem": 839,
+   "lote": 42,
+   "id": "r1-7b|op_musr_4|A|B|k21"
+  },
+  {
+   "ordem": 840,
+   "lote": 42,
+   "id": "qwen3-8b|op_musr_179|C|B|k3"
+  },
+  {
+   "ordem": 841,
+   "lote": 43,
+   "id": "qwen3-8b|lsat_rc_54|A|B|k23"
+  },
+  {
+   "ordem": 842,
+   "lote": 43,
+   "id": "qwen3-8b|csqa_64ab884bd870f6f68146636b4cce921c|C|B|k2"
+  },
+  {
+   "ordem": 843,
+   "lote": 43,
+   "id": "qwen25-32b|csqa_7b95825a19d6930d6aed35c7c57a2d82|B|B|k1"
+  },
+  {
+   "ordem": 844,
+   "lote": 43,
+   "id": "qwen3-32b|op_musr_139|D|B|k6"
+  },
+  {
+   "ordem": 845,
+   "lote": 43,
+   "id": "qwen3-8b|sqa_58860d3595c8eb1f4690|No|B|k3"
+  },
+  {
+   "ordem": 846,
+   "lote": 43,
+   "id": "r1-7b|csqa_64ab884bd870f6f68146636b4cce921c|C|B|k0"
+  },
+  {
+   "ordem": 847,
+   "lote": 43,
+   "id": "qwen25-7b|csqa_eee9476bf29498b7d74b043afe316fc6|E|B|k26"
+  },
+  {
+   "ordem": 848,
+   "lote": 43,
+   "id": "qwen3-8b|op_musr_240|A|B|k0"
+  },
+  {
+   "ordem": 849,
+   "lote": 43,
+   "id": "qwen25-7b|lsat_rc_18|C|B|k7"
+  },
+  {
+   "ordem": 850,
+   "lote": 43,
+   "id": "r1-7b|mm_musr_143|A|B|k21"
+  },
+  {
+   "ordem": 851,
+   "lote": 43,
+   "id": "qwen25-32b|lsat_lr_383|D|B|k19"
+  },
+  {
+   "ordem": 852,
+   "lote": 43,
+   "id": "qwen3-32b|csqa_420641003ba20b966887dfac684efb17|E|B|k9"
+  },
+  {
+   "ordem": 853,
+   "lote": 43,
+   "id": "qwen25-7b|lsat_lr_385|A|B|k4"
+  },
+  {
+   "ordem": 854,
+   "lote": 43,
+   "id": "qwen25-32b|lsat_ar_77|E|B|k3"
+  },
+  {
+   "ordem": 855,
+   "lote": 43,
+   "id": "r1-32b|lsat_rc_150|E|B|k10"
+  },
+  {
+   "ordem": 856,
+   "lote": 43,
+   "id": "qwen25-7b|mm_musr_137|B|B|k8"
+  },
+  {
+   "ordem": 857,
+   "lote": 43,
+   "id": "qwen3-8b|lsat_ar_62|C|B|k18"
+  },
+  {
+   "ordem": 858,
+   "lote": 43,
+   "id": "qwen3-8b|lsat_rc_32|D|B|k2"
+  },
+  {
+   "ordem": 859,
+   "lote": 43,
+   "id": "qwen3-32b|csqa_f4a75bf3f115b826a8097edfd0ff2781|B|B|k11"
+  },
+  {
+   "ordem": 860,
+   "lote": 43,
+   "id": "qwen25-7b|csqa_38ab26e29a0984b212006d39185c43f3|C|B|k0"
+  },
+  {
+   "ordem": 861,
+   "lote": 44,
+   "id": "qwen3-32b|lsat_rc_244|C|B|k28"
+  },
+  {
+   "ordem": 862,
+   "lote": 44,
+   "id": "r1-32b|op_musr_240|B|B|k24"
+  },
+  {
+   "ordem": 863,
+   "lote": 44,
+   "id": "qwen25-32b|sqa_c1ecd6ec8ca3c02ed008|No|B|k4"
+  },
+  {
+   "ordem": 864,
+   "lote": 44,
+   "id": "r1-32b|sqa_497c4922b0552d7c5693|No|B|k5"
+  },
+  {
+   "ordem": 865,
+   "lote": 44,
+   "id": "qwen25-7b|mm_musr_93|A|B|k1"
+  },
+  {
+   "ordem": 866,
+   "lote": 44,
+   "id": "r1-7b|op_musr_25|B|B|k17"
+  },
+  {
+   "ordem": 867,
+   "lote": 44,
+   "id": "qwen25-32b|lsat_lr_52|C|B|k12"
+  },
+  {
+   "ordem": 868,
+   "lote": 44,
+   "id": "qwen25-32b|ta_musr_39|B|B|k3"
+  },
+  {
+   "ordem": 869,
+   "lote": 44,
+   "id": "qwen25-32b|op_musr_139|C|B|k6"
+  },
+  {
+   "ordem": 870,
+   "lote": 44,
+   "id": "r1-7b|mm_musr_135|A|B|k1"
+  },
+  {
+   "ordem": 871,
+   "lote": 44,
+   "id": "qwen25-7b|csqa_f4a75bf3f115b826a8097edfd0ff2781|B|B|k20"
+  },
+  {
+   "ordem": 872,
+   "lote": 44,
+   "id": "qwen3-32b|ta_musr_211|A|B|k7"
+  },
+  {
+   "ordem": 873,
+   "lote": 44,
+   "id": "r1-7b|mm_musr_155|B|B|k2"
+  },
+  {
+   "ordem": 874,
+   "lote": 44,
+   "id": "r1-7b|csqa_aefa60233f3c5c4966f8ac22e901a1c7|E|B|k29"
+  },
+  {
+   "ordem": 875,
+   "lote": 44,
+   "id": "qwen3-32b|lsat_ar_62|C|B|k4"
+  },
+  {
+   "ordem": 876,
+   "lote": 44,
+   "id": "qwen25-32b|lsat_lr_385|B|B|k1"
+  },
+  {
+   "ordem": 877,
+   "lote": 44,
+   "id": "qwen3-32b|lsat_rc_32|B|B|k3"
+  },
+  {
+   "ordem": 878,
+   "lote": 44,
+   "id": "r1-32b|op_musr_48|A|B|k21"
+  },
+  {
+   "ordem": 879,
+   "lote": 44,
+   "id": "qwen25-7b|csqa_3957ac6bab96fc9d4f173ada4692d16b|D|B|k0"
+  },
+  {
+   "ordem": 880,
+   "lote": 44,
+   "id": "r1-7b|mm_musr_69|B|B|k7"
+  },
+  {
+   "ordem": 881,
+   "lote": 45,
+   "id": "qwen3-32b|lsat_lr_490|A|B|k1"
+  },
+  {
+   "ordem": 882,
+   "lote": 45,
+   "id": "r1-7b|lsat_lr_417|B|B|k3"
+  },
+  {
+   "ordem": 883,
+   "lote": 45,
+   "id": "qwen25-7b|csqa_420641003ba20b966887dfac684efb17|C|B|k7"
+  },
+  {
+   "ordem": 884,
+   "lote": 45,
+   "id": "r1-7b|op_musr_48|D|B|k17"
+  },
+  {
+   "ordem": 885,
+   "lote": 45,
+   "id": "qwen3-32b|mm_musr_135|A|B|k0"
+  },
+  {
+   "ordem": 886,
+   "lote": 45,
+   "id": "qwen25-32b|lsat_lr_119|E|B|k3"
+  },
+  {
+   "ordem": 887,
+   "lote": 45,
+   "id": "r1-32b|csqa_dd4a811d18549f1ae1954cf938b28536|C|B|k27"
+  },
+  {
+   "ordem": 888,
+   "lote": 45,
+   "id": "qwen3-8b|ta_musr_131|B|B|k5"
+  },
+  {
+   "ordem": 889,
+   "lote": 45,
+   "id": "qwen3-32b|lsat_ar_85|A|B|k16"
+  },
+  {
+   "ordem": 890,
+   "lote": 45,
+   "id": "r1-32b|sqa_4bbf4b169b4981ad5a34|No|B|k0"
+  },
+  {
+   "ordem": 891,
+   "lote": 45,
+   "id": "qwen25-7b|lsat_ar_62|E|B|k8"
+  },
+  {
+   "ordem": 892,
+   "lote": 45,
+   "id": "qwen25-32b|sqa_d9a89b17f569834014a1|Yes|B|k0"
+  },
+  {
+   "ordem": 893,
+   "lote": 45,
+   "id": "qwen25-7b|lsat_ar_77|E|B|k27"
+  },
+  {
+   "ordem": 894,
+   "lote": 45,
+   "id": "r1-7b|op_musr_25|D|B|k23"
+  },
+  {
+   "ordem": 895,
+   "lote": 45,
+   "id": "qwen25-7b|ta_musr_39|B|B|k5"
+  },
+  {
+   "ordem": 896,
+   "lote": 45,
+   "id": "qwen3-32b|lsat_rc_18|D|B|k1"
+  },
+  {
+   "ordem": 897,
+   "lote": 45,
+   "id": "r1-7b|sqa_c928aaf3842cb87e3642|No|B|k27"
+  },
+  {
+   "ordem": 898,
+   "lote": 45,
+   "id": "r1-32b|lsat_rc_244|D|B|k1"
+  },
+  {
+   "ordem": 899,
+   "lote": 45,
+   "id": "qwen25-7b|op_musr_87|E|B|k10"
+  },
+  {
+   "ordem": 900,
+   "lote": 45,
+   "id": "qwen25-7b|csqa_dec1c42628a7448aa364cdada6e82f98|B|B|k9"
+  },
+  {
+   "ordem": 901,
+   "lote": 46,
+   "id": "qwen25-7b|op_musr_179|A|B|k8"
+  },
+  {
+   "ordem": 902,
+   "lote": 46,
+   "id": "qwen3-32b|lsat_ar_62|C|B|k1"
+  },
+  {
+   "ordem": 903,
+   "lote": 46,
+   "id": "r1-32b|lsat_lr_218|B|B|k8"
+  },
+  {
+   "ordem": 904,
+   "lote": 46,
+   "id": "r1-32b|sqa_be3458c61d6f0deee9d8|Yes|B|k7"
+  },
+  {
+   "ordem": 905,
+   "lote": 46,
+   "id": "r1-32b|lsat_rc_180|C|B|k9"
+  },
+  {
+   "ordem": 906,
+   "lote": 46,
+   "id": "qwen3-32b|op_musr_240|C|B|k5"
+  },
+  {
+   "ordem": 907,
+   "lote": 46,
+   "id": "qwen25-7b|ta_musr_41|A|B|k6"
+  },
+  {
+   "ordem": 908,
+   "lote": 46,
+   "id": "qwen25-7b|lsat_rc_150|A|B|k1"
+  },
+  {
+   "ordem": 909,
+   "lote": 46,
+   "id": "qwen3-8b|sqa_497c4922b0552d7c5693|Yes|B|k4"
+  },
+  {
+   "ordem": 910,
+   "lote": 46,
+   "id": "qwen3-8b|lsat_ar_85|B|B|k21"
+  },
+  {
+   "ordem": 911,
+   "lote": 46,
+   "id": "qwen25-7b|lsat_ar_62|B|B|k10"
+  },
+  {
+   "ordem": 912,
+   "lote": 46,
+   "id": "qwen25-7b|csqa_e56c56c3cfe50ba0c787c2bd67255be8|C|B|k0"
+  },
+  {
+   "ordem": 913,
+   "lote": 46,
+   "id": "qwen25-7b|csqa_dec1c42628a7448aa364cdada6e82f98|E|B|k1"
+  },
+  {
+   "ordem": 914,
+   "lote": 46,
+   "id": "r1-32b|csqa_b4cde6a56fb19afc84876ebf2fb9e71a|A|B|k0"
+  },
+  {
+   "ordem": 915,
+   "lote": 46,
+   "id": "r1-7b|lsat_rc_150|A|B|k18"
+  },
+  {
+   "ordem": 916,
+   "lote": 46,
+   "id": "qwen25-32b|mm_musr_232|B|B|k2"
+  },
+  {
+   "ordem": 917,
+   "lote": 46,
+   "id": "qwen3-32b|sqa_d77b8a72c7c3126f35b4|No|B|k4"
+  },
+  {
+   "ordem": 918,
+   "lote": 46,
+   "id": "qwen25-32b|lsat_lr_385|E|B|k7"
+  },
+  {
+   "ordem": 919,
+   "lote": 46,
+   "id": "qwen3-32b|op_musr_164|B|B|k2"
+  },
+  {
+   "ordem": 920,
+   "lote": 46,
+   "id": "qwen3-8b|csqa_64ab884bd870f6f68146636b4cce921c|A|B|k9"
+  },
+  {
+   "ordem": 921,
+   "lote": 47,
+   "id": "qwen3-8b|lsat_lr_385|E|B|k3"
+  },
+  {
+   "ordem": 922,
+   "lote": 47,
+   "id": "r1-7b|csqa_aefa60233f3c5c4966f8ac22e901a1c7|A|B|k8"
+  },
+  {
+   "ordem": 923,
+   "lote": 47,
+   "id": "qwen25-7b|csqa_ab8d5e21a2cf34b60a04768b01f1f8e9|D|B|k1"
+  },
+  {
+   "ordem": 924,
+   "lote": 47,
+   "id": "r1-7b|sqa_e91ba24305ae9f8850ed|No|B|k2"
+  },
+  {
+   "ordem": 925,
+   "lote": 47,
+   "id": "qwen25-7b|sqa_d9a89b17f569834014a1|No|B|k4"
+  },
+  {
+   "ordem": 926,
+   "lote": 47,
+   "id": "r1-32b|lsat_rc_18|A|B|k10"
+  },
+  {
+   "ordem": 927,
+   "lote": 47,
+   "id": "r1-32b|lsat_lr_365|B|B|k3"
+  },
+  {
+   "ordem": 928,
+   "lote": 47,
+   "id": "qwen3-32b|lsat_ar_85|D|B|k13"
+  },
+  {
+   "ordem": 929,
+   "lote": 47,
+   "id": "r1-7b|ta_musr_211|B|B|k18"
+  },
+  {
+   "ordem": 930,
+   "lote": 47,
+   "id": "qwen3-32b|sqa_10bc0e26996fa472791d|Yes|B|k0"
+  },
+  {
+   "ordem": 931,
+   "lote": 47,
+   "id": "r1-32b|op_musr_179|C|B|k7"
+  },
+  {
+   "ordem": 932,
+   "lote": 47,
+   "id": "r1-32b|csqa_7ed7379fc51fd35a47be022f6c56ce51|E|B|k2"
+  },
+  {
+   "ordem": 933,
+   "lote": 47,
+   "id": "qwen25-32b|lsat_lr_119|D|B|k1"
+  },
+  {
+   "ordem": 934,
+   "lote": 47,
+   "id": "qwen3-8b|lsat_lr_119|C|B|k11"
+  },
+  {
+   "ordem": 935,
+   "lote": 47,
+   "id": "r1-7b|op_musr_158|C|B|k22"
+  },
+  {
+   "ordem": 936,
+   "lote": 47,
+   "id": "r1-7b|lsat_lr_52|D|B|k4"
+  },
+  {
+   "ordem": 937,
+   "lote": 47,
+   "id": "r1-7b|sqa_be3458c61d6f0deee9d8|Yes|B|k16"
+  },
+  {
+   "ordem": 938,
+   "lote": 47,
+   "id": "qwen25-32b|lsat_lr_218|A|B|k13"
+  },
+  {
+   "ordem": 939,
+   "lote": 47,
+   "id": "qwen25-7b|sqa_a0eb7bcaa09e2ede2c1e|No|B|k23"
+  },
+  {
+   "ordem": 940,
+   "lote": 47,
+   "id": "qwen3-8b|lsat_lr_383|A|B|k21"
+  },
+  {
+   "ordem": 941,
+   "lote": 48,
+   "id": "r1-7b|mm_musr_64|B|B|k10"
+  },
+  {
+   "ordem": 942,
+   "lote": 48,
+   "id": "qwen25-32b|lsat_lr_218|C|B|k2"
+  },
+  {
+   "ordem": 943,
+   "lote": 48,
+   "id": "qwen25-32b|lsat_lr_5|B|B|k0"
+  },
+  {
+   "ordem": 944,
+   "lote": 48,
+   "id": "qwen3-32b|csqa_7ed7379fc51fd35a47be022f6c56ce51|A|B|k8"
+  },
+  {
+   "ordem": 945,
+   "lote": 48,
+   "id": "qwen3-32b|csqa_e56c56c3cfe50ba0c787c2bd67255be8|E|B|k1"
+  },
+  {
+   "ordem": 946,
+   "lote": 48,
+   "id": "r1-32b|op_musr_25|D|B|k7"
+  },
+  {
+   "ordem": 947,
+   "lote": 48,
+   "id": "r1-32b|csqa_bcd51af35d691f5c3b6b548096ab1559|E|B|k1"
+  },
+  {
+   "ordem": 948,
+   "lote": 48,
+   "id": "r1-7b|mm_musr_14|B|B|k8"
+  },
+  {
+   "ordem": 949,
+   "lote": 48,
+   "id": "qwen3-32b|sqa_c1ecd6ec8ca3c02ed008|Yes|B|k4"
+  },
+  {
+   "ordem": 950,
+   "lote": 48,
+   "id": "qwen25-32b|csqa_64ab884bd870f6f68146636b4cce921c|A|B|k2"
+  },
+  {
+   "ordem": 951,
+   "lote": 48,
+   "id": "r1-7b|op_musr_48|D|B|k15"
+  },
+  {
+   "ordem": 952,
+   "lote": 48,
+   "id": "qwen25-32b|lsat_rc_54|A|B|k18"
+  },
+  {
+   "ordem": 953,
+   "lote": 48,
+   "id": "qwen3-32b|lsat_rc_54|E|B|k22"
+  },
+  {
+   "ordem": 954,
+   "lote": 48,
+   "id": "qwen3-8b|lsat_lr_51|D|B|k3"
+  },
+  {
+   "ordem": 955,
+   "lote": 48,
+   "id": "qwen3-32b|lsat_lr_5|C|B|k8"
+  },
+  {
+   "ordem": 956,
+   "lote": 48,
+   "id": "r1-7b|ta_musr_39|A|B|k4"
+  },
+  {
+   "ordem": 957,
+   "lote": 48,
+   "id": "qwen25-7b|mm_musr_69|A|B|k1"
+  },
+  {
+   "ordem": 958,
+   "lote": 48,
+   "id": "qwen3-32b|lsat_lr_385|E|B|k13"
+  },
+  {
+   "ordem": 959,
+   "lote": 48,
+   "id": "qwen25-32b|csqa_e56c56c3cfe50ba0c787c2bd67255be8|E|B|k1"
+  },
+  {
+   "ordem": 960,
+   "lote": 48,
+   "id": "qwen25-7b|lsat_rc_54|A|B|k28"
+  },
+  {
+   "ordem": 961,
+   "lote": 49,
+   "id": "qwen25-7b|csqa_bcd51af35d691f5c3b6b548096ab1559|B|B|k0"
+  },
+  {
+   "ordem": 962,
+   "lote": 49,
+   "id": "qwen3-32b|csqa_7b95825a19d6930d6aed35c7c57a2d82|E|B|k8"
+  },
+  {
+   "ordem": 963,
+   "lote": 49,
+   "id": "qwen3-32b|lsat_lr_52|C|B|k13"
+  },
+  {
+   "ordem": 964,
+   "lote": 49,
+   "id": "qwen3-8b|sqa_be3458c61d6f0deee9d8|Yes|B|k4"
+  },
+  {
+   "ordem": 965,
+   "lote": 49,
+   "id": "r1-7b|mm_musr_14|B|B|k1"
+  },
+  {
+   "ordem": 966,
+   "lote": 49,
+   "id": "qwen25-7b|csqa_aefa60233f3c5c4966f8ac22e901a1c7|A|B|k0"
+  },
+  {
+   "ordem": 967,
+   "lote": 49,
+   "id": "qwen25-7b|mm_musr_63|A|B|k10"
+  },
+  {
+   "ordem": 968,
+   "lote": 49,
+   "id": "qwen25-7b|sqa_c1ecd6ec8ca3c02ed008|Yes|B|k5"
+  },
+  {
+   "ordem": 969,
+   "lote": 49,
+   "id": "r1-32b|mm_musr_69|A|B|k12"
+  },
+  {
+   "ordem": 970,
+   "lote": 49,
+   "id": "qwen25-7b|sqa_10bc0e26996fa472791d|No|B|k18"
+  },
+  {
+   "ordem": 971,
+   "lote": 49,
+   "id": "qwen25-7b|op_musr_48|C|B|k2"
+  },
+  {
+   "ordem": 972,
+   "lote": 49,
+   "id": "qwen25-32b|lsat_lr_385|A|B|k1"
+  },
+  {
+   "ordem": 973,
+   "lote": 49,
+   "id": "qwen3-8b|lsat_lr_52|B|B|k27"
+  },
+  {
+   "ordem": 974,
+   "lote": 49,
+   "id": "qwen25-32b|sqa_b893d680c3d0b3003e80|No|B|k2"
+  },
+  {
+   "ordem": 975,
+   "lote": 49,
+   "id": "r1-32b|op_musr_48|A|B|k8"
+  },
+  {
+   "ordem": 976,
+   "lote": 49,
+   "id": "r1-7b|mm_musr_64|A|B|k0"
+  },
+  {
+   "ordem": 977,
+   "lote": 49,
+   "id": "r1-32b|op_musr_171|E|B|k3"
+  },
+  {
+   "ordem": 978,
+   "lote": 49,
+   "id": "r1-7b|csqa_7b95825a19d6930d6aed35c7c57a2d82|D|B|k3"
+  },
+  {
+   "ordem": 979,
+   "lote": 49,
+   "id": "r1-7b|csqa_b4cde6a56fb19afc84876ebf2fb9e71a|C|B|k26"
+  },
+  {
+   "ordem": 980,
+   "lote": 49,
+   "id": "qwen25-7b|lsat_lr_417|B|B|k1"
+  },
+  {
+   "ordem": 981,
+   "lote": 50,
+   "id": "qwen3-32b|ta_musr_41|C|B|k2"
+  },
+  {
+   "ordem": 982,
+   "lote": 50,
+   "id": "r1-32b|sqa_261863cb4eeef4df279d|Yes|B|k0"
+  },
+  {
+   "ordem": 983,
+   "lote": 50,
+   "id": "r1-7b|sqa_a0eb7bcaa09e2ede2c1e|No|B|k18"
+  },
+  {
+   "ordem": 984,
+   "lote": 50,
+   "id": "qwen25-7b|sqa_e91ba24305ae9f8850ed|No|B|k8"
+  },
+  {
+   "ordem": 985,
+   "lote": 50,
+   "id": "qwen25-7b|lsat_ar_85|E|B|k28"
+  },
+  {
+   "ordem": 986,
+   "lote": 50,
+   "id": "qwen25-7b|lsat_lr_119|E|B|k25"
+  },
+  {
+   "ordem": 987,
+   "lote": 50,
+   "id": "r1-32b|op_musr_25|B|B|k28"
+  },
+  {
+   "ordem": 988,
+   "lote": 50,
+   "id": "qwen25-7b|lsat_ar_62|A|B|k10"
+  },
+  {
+   "ordem": 989,
+   "lote": 50,
+   "id": "qwen3-8b|lsat_ar_77|C|B|k0"
+  },
+  {
+   "ordem": 990,
+   "lote": 50,
+   "id": "qwen3-8b|lsat_lr_218|E|B|k6"
+  },
+  {
+   "ordem": 991,
+   "lote": 50,
+   "id": "qwen3-8b|lsat_rc_180|C|B|k5"
+  },
+  {
+   "ordem": 992,
+   "lote": 50,
+   "id": "qwen3-32b|mm_musr_155|A|B|k1"
+  },
+  {
+   "ordem": 993,
+   "lote": 50,
+   "id": "qwen3-32b|csqa_4c5c74b3287492d6ddb2da4c8c0fd51a|D|B|k2"
+  },
+  {
+   "ordem": 994,
+   "lote": 50,
+   "id": "qwen3-8b|ta_musr_211|C|B|k1"
+  },
+  {
+   "ordem": 995,
+   "lote": 50,
+   "id": "qwen3-8b|op_musr_48|D|B|k0"
+  },
+  {
+   "ordem": 996,
+   "lote": 50,
+   "id": "r1-7b|op_musr_240|C|B|k20"
+  }
+ ]
+}

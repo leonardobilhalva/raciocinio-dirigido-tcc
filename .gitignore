@@ -1,0 +1,4 @@
+__pycache__/
+dados/brutos/
+dados/itens-*.json
+experimento/saida/
