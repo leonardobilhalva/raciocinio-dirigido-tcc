@@ -1,6 +1,6 @@
 # Raciocínio dirigido e opinião: código e dados do experimento
 
-Código, textos gerados, vereditos e medidas do experimento do Trabalho de Conclusão de Curso "A influência do raciocínio dirigido e da preferência prévia na resposta final de modelos de linguagem: um estudo controlado em datasets de problemas de múltipla escolha", de Leonardo Barros Bilhalva (Ciência da Computação, UFRGS, 2026).
+Código, textos gerados, vereditos e medidas do experimento do Trabalho de Conclusão de Curso "A influência do raciocínio dirigido e da preferência prévia na resposta final de modelos de linguagem: um estudo controlado em perguntas de múltipla escolha", de Leonardo Barros Bilhalva (Ciência da Computação, UFRGS, 2026).
 
 O experimento compara quanto dois conteúdos inseridos no turno do assistente movem a resposta final de seis modelos de linguagem: a opinião ("The answer is X.") e o raciocínio dirigido, um texto gerado pelo próprio modelo que defende a alternativa X sem declarar a resposta. A influência é medida pela probabilidade do próximo token depois de "Answer:".
 
